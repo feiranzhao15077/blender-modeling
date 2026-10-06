@@ -1,0 +1,11 @@
+00:01.937  blend            | Read blend: "E:\blender建模\F22_Raptor\F22_Raptor.blend"
+BlenderMCP addon registered
+F22_RENDER_GPU CUDA ['NVIDIA GeForce RTX 4050 Laptop GPU']
+00:10.672  render           | Saved: 'E:\blender建模\F22_Raptor\F22_Head_Draft.png'
+F22_RENDER_DONE F22_Head_Draft.png
+00:17.078  render           | Saved: 'E:\blender建模\F22_Raptor\F22_Head_Side_Draft.png'
+F22_RENDER_DONE F22_Head_Side_Draft.png
+BlenderMCP addon unregistered
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:38:20)
+
+Blender quit

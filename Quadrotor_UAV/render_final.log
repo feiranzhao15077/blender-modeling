@@ -1,0 +1,16 @@
+00:02.140  blend            | Read blend: "E:\blender建模\Quadrotor_UAV\QX450_Research_UAV.blend"
+00:18.671  render           | Saved: 'E:\blender建模\Quadrotor_UAV\QX450_Hero.png'
+BlenderMCP addon registered
+QX_RENDER_DONE QX450_Hero.png
+00:31.968  render           | Saved: 'E:\blender建模\Quadrotor_UAV\QX450_Exploded.png'
+QX_RENDER_DONE QX450_Exploded.png
+00:57.046  render           | Saved: 'E:\blender建模\Quadrotor_UAV\QX450_Motor_Detail.png'
+QX_RENDER_DONE QX450_Motor_Detail.png
+01:26.703  render           | Saved: 'E:\blender建模\Quadrotor_UAV\QX450_Gimbal_Detail.png'
+QX_RENDER_DONE QX450_Gimbal_Detail.png
+01:40.437  render           | Saved: 'E:\blender建模\Quadrotor_UAV\QX450_Electronics_Detail.png'
+QX_RENDER_DONE QX450_Electronics_Detail.png
+BlenderMCP addon unregistered
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:38:20)
+
+Blender quit

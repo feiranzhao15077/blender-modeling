@@ -1,0 +1,18 @@
+00:01.937  blend            | Read blend: "E:\blender建模\Radar_Rover\R04_Radar_Rover.blend"
+00:02.359  cycles           | WARNING Driver version is too old
+01:12.562  render           | Saved: 'E:\blender建模\Radar_Rover\R04_Hero.png'
+BlenderMCP addon registered
+信息: 已打包 2 个文件
+信息: 已另存为 "R04_Radar_Rover.blend"
+RENDER hero complete
+02:37.921  render           | Saved: 'E:\blender建模\Radar_Rover\R04_Radar_Detail.png'
+RENDER radar mechanics complete
+03:56.437  render           | Saved: 'E:\blender建模\Radar_Rover\R04_Exploded.png'
+信息: 已另存为 "R04_Radar_Rover_Exploded.blend"
+RENDER exploded complete
+信息: 已另存为 "R04_Radar_Rover.blend"
+PRESENTATION_COMPLETE
+BlenderMCP addon unregistered
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:38:20)
+
+Blender quit

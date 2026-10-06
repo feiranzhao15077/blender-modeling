@@ -1,0 +1,20 @@
+00:01.844  blend            | Read blend: "E:\blender建模\SAR_Satellite\SAR_Satellite.blend"
+00:02.110  cycles           | WARNING Driver version is too old
+01:08.141  render           | Saved: 'E:\blender建模\SAR_Satellite\renders\SAR_Hero.png'
+BlenderMCP addon registered
+RENDER_COMPLETE SAR_Hero
+01:50.922  render           | Saved: 'E:\blender建模\SAR_Satellite\renders\SAR_Radar_Detail.png'
+RENDER_COMPLETE SAR_Radar_Detail
+02:54.500  render           | Saved: 'E:\blender建模\SAR_Satellite\renders\SAR_Bus_Detail.png'
+RENDER_COMPLETE SAR_Bus_Detail
+03:16.407  render           | Saved: 'E:\blender建模\SAR_Satellite\renders\SAR_Exploded.png'
+RENDER_COMPLETE SAR_Exploded
+信息: 已另存为 "SAR_Satellite_Exploded.blend"
+信息: 没有新的文件被打包
+信息: 已另存为 "SAR_Satellite.blend"
+PRESENTATION_COMPLETE
+BlenderMCP addon unregistered
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:38:20)
+
+Blender quit
+Error: Not freed memory blocks: 1, total unfreed memory 0.000023 MB

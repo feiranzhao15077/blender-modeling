@@ -1,0 +1,8 @@
+00:01.875  blend            | Read blend: "E:\blender建模\J20\J20_精修版_V3.blend"
+BlenderMCP addon registered
+信息: 已另存为 "J20_参考优化版_V6.blend"
+V6_BUILD_COMPLETE {"file": "E:\\blender建模\\J20\\J20_参考优化版_V6.blend", "source": "J20_精修版_V3.blend", "scene": "J20 | V6 reference refinement, flat canards", "objects": 796, "dimensions_m": [21.200000142528097, 12.999999241231649, 4.6999997447640816], "triangles_evaluated": 226896, "pose": "level canards, extended gear", "blender": "5.2.1 LTS"}
+BlenderMCP addon unregistered
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:38:20)
+
+Blender quit

@@ -1,0 +1,10 @@
+from pathlib import Path
+p=Path(r'E:\无人机unity\ArtSource\Aircraft\J16\WebShowcase\J16_Web_3D_Pack\tools\check_and_preview_glb.py')
+s=p.read_text(encoding='utf-8').replace("WORK=PACK.parent/'J16_Web_3D_Work'", "WORK=PACK.parent/'J20_Web_3D_Work'")
+s=s.replace("'Canopy glass'", "'Smoked gold blue canopy'").replace('<.9', '<.8')
+s=s.replace("gltf_nose_axis='+Z'", "gltf_nose_axis='-X'")
+s=s.replace("target=[14.7,21.9,5.9196558]", "manifest=json.loads((WORK/'build_manifest.json').read_text(encoding='utf-8'))\n    target=manifest['variants'][path.name]['dimensions_blender_m']")
+s=s.replace("('j16.glb','j16-lite.glb')", "('j20.glb','j16-lite.glb')").replace("filename=='j16.glb'", "filename=='j20.glb'")
+s=s.replace("(25,-32,13),(0,-.05,2.6),25.5", "(-25,-32,13),(0,0,2.25),25.5")
+s=s.replace("(9,-15.6,7.5),(0,-6.55,3.2),9.8", "(-12,-11,7.5),(-5,0,2.65),8.5")
+p.write_text(s,encoding='utf-8')

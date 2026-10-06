@@ -1,0 +1,145 @@
+00:02.031  blend            | Read blend: "E:\blender建模\F22_Raptor\F22_Raptor.blend"
+BlenderMCP addon registered
+INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.2\5.2\scripts\addons_core\io_scene_gltf2\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.2\5.2\scripts\addons_core\io_scene_gltf2\bf_intern_meshopt_bridge.dll
+08:38:33 | INFO: Starting glTF 2.0 export
+08:38:33 | INFO: Extracting primitive: F22_Cockpit_Canopy baked surfaces
+08:38:33 | INFO: Primitives created: 11
+08:38:33 | INFO: Extracting primitive: F22_Engine_Left baked surfaces
+08:38:33 | INFO: Primitives created: 8
+08:38:33 | INFO: Extracting primitive: F22_Engine_Right baked surfaces
+08:38:33 | INFO: Primitives created: 8
+08:38:33 | INFO: Extracting primitive: F22 | 2D nozzle lower hinge 1 baked surfaces
+08:38:33 | INFO: Primitives created: 3
+08:38:33 | INFO: Extracting primitive: F22 | 2D nozzle lower hinge -1 baked surfaces
+08:38:33 | INFO: Primitives created: 3
+08:38:33 | INFO: Extracting primitive: F22 | 2D nozzle upper hinge 1 baked surfaces
+08:38:33 | INFO: Primitives created: 3
+08:38:33 | INFO: Extracting primitive: F22 | 2D nozzle upper hinge -1 baked surfaces
+08:38:33 | INFO: Primitives created: 3
+08:38:33 | INFO: Extracting primitive: F22_Exhaust_Nozzles baked surfaces
+08:38:33 | INFO: Primitives created: 3
+08:38:33 | INFO: Extracting primitive: F22_Horizontal_Stabilators baked surfaces
+08:38:33 | INFO: Primitives created: 2
+08:38:33 | INFO: Extracting primitive: F22 | Main gear door hinge 1 baked surfaces
+08:38:33 | INFO: Primitives created: 2
+08:38:33 | INFO: Extracting primitive: F22 | Main gear door hinge -1 baked surfaces
+08:38:33 | INFO: Primitives created: 2
+08:38:33 | INFO: Extracting primitive: F22 | Main landing gear retract pivot 1 baked surfaces
+08:38:33 | INFO: Primitives created: 6
+08:38:33 | INFO: Extracting primitive: F22 | Main landing gear retract pivot -1 baked surfaces
+08:38:33 | INFO: Primitives created: 6
+08:38:33 | INFO: Extracting primitive: F22 | Nose gear door hinge 1 baked surfaces
+08:38:33 | INFO: Primitives created: 1
+08:38:33 | INFO: Extracting primitive: F22 | Nose gear door hinge -1 baked surfaces
+08:38:33 | INFO: Primitives created: 1
+08:38:33 | INFO: Extracting primitive: F22 | Nose landing gear retract pivot baked surfaces
+08:38:33 | INFO: Primitives created: 7
+08:38:33 | INFO: Extracting primitive: F22_Landing_Gear baked surfaces
+08:38:33 | INFO: Primitives created: 2
+08:38:33 | INFO: Extracting primitive: F22 | Left_Wing inboard flaperon baked surfaces
+08:38:33 | INFO: Primitives created: 1
+08:38:33 | INFO: Extracting primitive: F22 | Left_Wing outboard aileron baked surfaces
+08:38:33 | INFO: Primitives created: 1
+08:38:33 | INFO: Extracting primitive: F22_Left_Wing baked surfaces
+08:38:33 | INFO: Primitives created: 6
+08:38:33 | INFO: Extracting primitive: F22_Main_Fuselage baked surfaces
+08:38:33 | INFO: Primitives created: 5
+08:38:33 | INFO: Extracting primitive: F22_Nose_Radome baked surfaces
+08:38:33 | INFO: Primitives created: 2
+08:38:33 | INFO: Extracting primitive: F22 | Right_Wing inboard flaperon baked surfaces
+08:38:33 | INFO: Primitives created: 1
+08:38:33 | INFO: Extracting primitive: F22 | Right_Wing outboard aileron baked surfaces
+08:38:33 | INFO: Primitives created: 1
+08:38:33 | INFO: Extracting primitive: F22_Right_Wing baked surfaces
+08:38:33 | INFO: Primitives created: 6
+08:38:33 | INFO: Extracting primitive: F22_Sensors_and_Markings baked surfaces
+08:38:33 | INFO: Primitives created: 9
+08:38:33 | INFO: Extracting primitive: F22_Vertical_Tails baked surfaces
+08:38:33 | INFO: Primitives created: 5
+08:38:33 | INFO: Extracting primitive: F22 | Main weapon bay door hinge 1 baked surfaces
+08:38:33 | INFO: Primitives created: 5
+08:38:33 | INFO: Extracting primitive: F22 | Main weapon bay door hinge -1 baked surfaces
+08:38:33 | INFO: Primitives created: 5
+08:38:33 | INFO: Extracting primitive: F22 | Side weapon bay upper hinge 1 baked surfaces
+08:38:33 | INFO: Primitives created: 2
+08:38:33 | INFO: Extracting primitive: F22 | Side weapon bay upper hinge -1 baked surfaces
+08:38:33 | INFO: Primitives created: 2
+08:38:33 | INFO: Extracting primitive: F22_Weapon_Bays baked surfaces
+08:38:33 | INFO: Primitives created: 8
+08:38:33 | INFO: Finished glTF 2.0 export in 0.46921873092651367 s
+
+F22_WEB_DONE F22_Raptor.glb
+08:38:33 | INFO: Starting glTF 2.0 export
+08:38:33 | INFO: Extracting primitive: F22_Cockpit_Canopy baked surfaces
+08:38:33 | INFO: Primitives created: 11
+08:38:33 | INFO: Extracting primitive: F22_Engine_Left baked surfaces
+08:38:33 | INFO: Primitives created: 8
+08:38:33 | INFO: Extracting primitive: F22_Engine_Right baked surfaces
+08:38:33 | INFO: Primitives created: 8
+08:38:33 | INFO: Extracting primitive: F22 | 2D nozzle lower hinge 1 baked surfaces
+08:38:33 | INFO: Primitives created: 3
+08:38:33 | INFO: Extracting primitive: F22 | 2D nozzle lower hinge -1 baked surfaces
+08:38:33 | INFO: Primitives created: 3
+08:38:33 | INFO: Extracting primitive: F22 | 2D nozzle upper hinge 1 baked surfaces
+08:38:33 | INFO: Primitives created: 3
+08:38:33 | INFO: Extracting primitive: F22 | 2D nozzle upper hinge -1 baked surfaces
+08:38:33 | INFO: Primitives created: 3
+08:38:33 | INFO: Extracting primitive: F22_Exhaust_Nozzles baked surfaces
+08:38:33 | INFO: Primitives created: 3
+08:38:33 | INFO: Extracting primitive: F22_Horizontal_Stabilators baked surfaces
+08:38:33 | INFO: Primitives created: 2
+08:38:33 | INFO: Extracting primitive: F22 | Main gear door hinge 1 baked surfaces
+08:38:33 | INFO: Primitives created: 2
+08:38:33 | INFO: Extracting primitive: F22 | Main gear door hinge -1 baked surfaces
+08:38:33 | INFO: Primitives created: 2
+08:38:33 | INFO: Extracting primitive: F22 | Main landing gear retract pivot 1 baked surfaces
+08:38:33 | INFO: Primitives created: 6
+08:38:33 | INFO: Extracting primitive: F22 | Main landing gear retract pivot -1 baked surfaces
+08:38:33 | INFO: Primitives created: 6
+08:38:33 | INFO: Extracting primitive: F22 | Nose gear door hinge 1 baked surfaces
+08:38:33 | INFO: Primitives created: 1
+08:38:33 | INFO: Extracting primitive: F22 | Nose gear door hinge -1 baked surfaces
+08:38:33 | INFO: Primitives created: 1
+08:38:33 | INFO: Extracting primitive: F22 | Nose landing gear retract pivot baked surfaces
+08:38:33 | INFO: Primitives created: 7
+08:38:33 | INFO: Extracting primitive: F22_Landing_Gear baked surfaces
+08:38:33 | INFO: Primitives created: 2
+08:38:33 | INFO: Extracting primitive: F22 | Left_Wing inboard flaperon baked surfaces
+08:38:33 | INFO: Primitives created: 1
+08:38:33 | INFO: Extracting primitive: F22 | Left_Wing outboard aileron baked surfaces
+08:38:33 | INFO: Primitives created: 1
+08:38:33 | INFO: Extracting primitive: F22_Left_Wing baked surfaces
+08:38:33 | INFO: Primitives created: 6
+08:38:33 | INFO: Extracting primitive: F22_Main_Fuselage baked surfaces
+08:38:33 | INFO: Primitives created: 5
+08:38:33 | INFO: Extracting primitive: F22_Nose_Radome baked surfaces
+08:38:33 | INFO: Primitives created: 2
+08:38:33 | INFO: Extracting primitive: F22 | Right_Wing inboard flaperon baked surfaces
+08:38:33 | INFO: Primitives created: 1
+08:38:33 | INFO: Extracting primitive: F22 | Right_Wing outboard aileron baked surfaces
+08:38:33 | INFO: Primitives created: 1
+08:38:33 | INFO: Extracting primitive: F22_Right_Wing baked surfaces
+08:38:33 | INFO: Primitives created: 6
+08:38:33 | INFO: Extracting primitive: F22_Sensors_and_Markings baked surfaces
+08:38:33 | INFO: Primitives created: 9
+08:38:33 | INFO: Extracting primitive: F22_Vertical_Tails baked surfaces
+08:38:33 | INFO: Primitives created: 5
+08:38:33 | INFO: Extracting primitive: F22 | Main weapon bay door hinge 1 baked surfaces
+08:38:33 | INFO: Primitives created: 5
+08:38:33 | INFO: Extracting primitive: F22 | Main weapon bay door hinge -1 baked surfaces
+08:38:33 | INFO: Primitives created: 5
+08:38:33 | INFO: Extracting primitive: F22 | Side weapon bay upper hinge 1 baked surfaces
+08:38:33 | INFO: Primitives created: 2
+08:38:33 | INFO: Extracting primitive: F22 | Side weapon bay upper hinge -1 baked surfaces
+08:38:33 | INFO: Primitives created: 2
+08:38:33 | INFO: Extracting primitive: F22_Weapon_Bays baked surfaces
+08:38:33 | INFO: Primitives created: 8
+08:38:35 | INFO: Finished glTF 2.0 export in 1.8086590766906738 s
+
+F22_WEB_DONE F22_Raptor_Animated.glb
+[{"file": "F22_Raptor.glb", "bytes": 6676852, "nodes": 65, "meshes": 32, "triangles": 251460, "animations": []}, {"file": "F22_Raptor_Animated.glb", "bytes": 6817696, "nodes": 65, "meshes": 32, "triangles": 251460, "animations": ["F22_Exhibition"]}]
+BlenderMCP addon unregistered
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:38:20)
+
+Blender quit

@@ -1,0 +1,16 @@
+[
+  {
+    "file": "QX450_Web.glb",
+    "bytes": 10336096,
+    "nodes": 38,
+    "meshes": 18,
+    "animations": 0
+  },
+  {
+    "file": "QX450_Web_Animated.glb",
+    "bytes": 10395284,
+    "nodes": 38,
+    "meshes": 18,
+    "animations": 1
+  }
+]

@@ -1,0 +1,12 @@
+00:01.735  blend            | Read blend: "E:\blender建模\J20\J20_正视构型修正版_V5.blend"
+00:02.704  cycles           | WARNING Driver version is too old
+00:14.969  render           | Saved: 'E:\blender建模\J20\J20_V5_正面.png'
+BlenderMCP addon registered
+V5_RENDER_COMPLETE J20_V5_正面.png
+00:27.157  render           | Saved: 'E:\blender建模\J20\J20_V5_前侧.png'
+V5_RENDER_COMPLETE J20_V5_前侧.png
+V5_ALL_RENDERS_COMPLETE
+BlenderMCP addon unregistered
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:38:20)
+
+Blender quit

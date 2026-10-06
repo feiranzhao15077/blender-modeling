@@ -1,0 +1,20 @@
+[
+  {
+    "file": "RQ4_Global_Hawk.glb",
+    "bytes": 6827252,
+    "nodes": 43,
+    "meshes": 19,
+    "triangles": 277314,
+    "animations": []
+  },
+  {
+    "file": "RQ4_Global_Hawk_Animated.glb",
+    "bytes": 6909244,
+    "nodes": 43,
+    "meshes": 19,
+    "triangles": 277314,
+    "animations": [
+      "RQ4_Demonstration"
+    ]
+  }
+]

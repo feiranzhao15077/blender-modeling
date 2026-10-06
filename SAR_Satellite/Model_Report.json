@@ -1,0 +1,63 @@
+{
+  "design": "EO-01 SAR research exhibition concept",
+  "units": "metres",
+  "spacecraft_envelope_m": [
+    12.5,
+    4.4026,
+    3.2
+  ],
+  "bus_structure_m": [
+    3.0,
+    2.0,
+    2.2
+  ],
+  "solar_frame_span_m": 12.0,
+  "tip_sensor_span_m": 12.5,
+  "sar_aperture_frame_m": [
+    9.0,
+    1.5
+  ],
+  "model_objects": 1626,
+  "evaluated_triangles": 254428,
+  "rf_modules": 54,
+  "pv_cells": 480,
+  "module_names": [
+    "Bus_Structure",
+    "Battery_Module",
+    "SAR_Antenna_Panel",
+    "Support_Truss",
+    "SAR_Payload_Module",
+    "Antenna_Deployment_Mechanism",
+    "Solar_Array_Left",
+    "Solar_Array_Right",
+    "Attitude_Control_System",
+    "Reaction_Wheel_Module",
+    "Thruster_Module",
+    "Communication_Antenna"
+  ],
+  "animation_clips": [
+    "Orbit_360",
+    "Exploded_Assembly"
+  ],
+  "timeline": {
+    "Orbit_360": [
+      1,
+      241
+    ],
+    "Exploded_Assembly": [
+      301,
+      493
+    ],
+    "full_exploded_frame": 397
+  },
+  "earth_texture_source": "https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-topography-bathymetry/",
+  "notes": [
+    "Reference image proportions interpreted using the written dimensions.",
+    "Dark RF surface follows the written brief rather than the pale reference illustration.",
+    "Exhibition concept, not an RF validated or flight certified design.",
+    "Earth is scaled scenery and is omitted from the GLB."
+  ],
+  "web_mesh_objects": 13,
+  "web_triangles": 254428,
+  "web_glb_bytes": 12104392
+}

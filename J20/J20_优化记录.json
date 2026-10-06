@@ -1,0 +1,22 @@
+{
+  "file": "E:\\blender建模\\J20\\J20_优化版.blend",
+  "objects": 786,
+  "target_dimensions_m": [
+    21.2,
+    13.0,
+    4.5
+  ],
+  "evaluated_dimensions_m": [
+    21.2,
+    13.0,
+    4.5
+  ],
+  "vertical_tail_cant_deg": 26.5,
+  "mesh_vertices": 31146,
+  "separate_controls": 6,
+  "packed_references": 3,
+  "revision_fixes": [
+    "Non-inverting tapered nose sections",
+    "Closed buried engine shoulder front caps"
+  ]
+}

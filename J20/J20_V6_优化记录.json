@@ -1,0 +1,14 @@
+{
+  "file": "E:\\blender建模\\J20\\J20_参考优化版_V6.blend",
+  "source": "J20_精修版_V3.blend",
+  "scene": "J20 | V6 reference refinement, flat canards",
+  "objects": 798,
+  "dimensions_m": [
+    21.200000142528097,
+    12.999999241231649,
+    4.6999997447640816
+  ],
+  "triangles_evaluated": 226896,
+  "pose": "level canards, extended gear",
+  "blender": "5.2.1 LTS"
+}

@@ -1,0 +1,23 @@
+00:01.734  blend            | Read blend: "E:\blender建模\J20\J20_精修版_V3.blend"
+BlenderMCP addon registered
+信息: 已另存为 "J20_参考优化版_V6.blend"
+V6_BUILD_COMPLETE {"file": "E:\\blender建模\\J20\\J20_参考优化版_V6.blend", "source": "J20_精修版_V3.blend", "scene": "J20 | V6 reference refinement, flat canards", "objects": 798, "dimensions_m": [21.200000142528097, 12.999999241231649, 4.6999997447640816], "triangles_evaluated": 226896, "pose": "level canards, extended gear", "blender": "5.2.1 LTS"}
+00:05.203  cycles           | WARNING Driver version is too old
+00:18.703  render           | Saved: 'E:\blender建模\J20\J20_V6_前侧.png'
+V6_RENDER_COMPLETE J20_V6_前侧.png
+00:26.156  render           | Saved: 'E:\blender建模\J20\J20_V6_正视.png'
+V6_RENDER_COMPLETE J20_V6_正视.png
+00:32.890  render           | Saved: 'E:\blender建模\J20\J20_V6_侧视.png'
+V6_RENDER_COMPLETE J20_V6_侧视.png
+00:43.656  render           | Saved: 'E:\blender建模\J20\J20_V6_俯视.png'
+V6_RENDER_COMPLETE J20_V6_俯视.png
+00:57.625  render           | Saved: 'E:\blender建模\J20\J20_V6_后侧.png'
+V6_RENDER_COMPLETE J20_V6_后侧.png
+01:14.187  render           | Saved: 'E:\blender建模\J20\J20_V6_喷口细节.png'
+V6_RENDER_COMPLETE J20_V6_喷口细节.png
+01:30.750  render           | Saved: 'E:\blender建模\J20\J20_V6_座舱细节.png'
+V6_RENDER_COMPLETE J20_V6_座舱细节.png
+BlenderMCP addon unregistered
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:38:20)
+
+Blender quit

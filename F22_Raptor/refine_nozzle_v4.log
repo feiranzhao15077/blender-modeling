@@ -1,0 +1,8 @@
+00:01.781  blend            | Read blend: "E:\blender建模\F22_Raptor\F22_Raptor.blend"
+BlenderMCP addon registered
+信息: 已另存为 "F22_Raptor.blend"
+F22_AFT_REFINED {"revision": 4, "main_gear_track": 3.8, "tail_cant_degrees": 26, "aft_shell_max_width": 5.04, "engine_visual_center_spacing": 1.98, "nozzle_outer_span": 3.574, "nozzle_exit_width": 1.52, "nozzle_exit_height": 0.5199999999999998, "nozzle_width_reduction_percent": 23.4, "nozzle_height_reduction_percent": 37.0, "wing_trailing_edge_thickness": 0.0065, "aft_body_vertices": 15832, "reference_dimensions": "Approximate illustration cues; proportions reconstructed visually", "cameras": ["Rear_Orthographic", "Aft_Detail", "Aft_Underside", "Aft_Gear"], "backup": "revisions/F22_Raptor_before_nozzle_v4.blend"}
+BlenderMCP addon unregistered
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:38:20)
+
+Blender quit

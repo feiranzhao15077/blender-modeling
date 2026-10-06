@@ -1,0 +1,21 @@
+E:\blender建模\SAR_Satellite\build_satellite.py:155: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(name);m.use_nodes=True
+BUILD bus completed
+BUILD phased array completed
+BUILD solar wings completed
+BUILD spacecraft subsystems completed
+E:\blender建模\SAR_Satellite\build_satellite.py:632: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  world=bpy.data.worlds.new('Deep orbital night');world.use_nodes=True
+E:\blender建模\SAR_Satellite\build_satellite.py:652: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  at=bpy.data.materials.new('Atmospheric limb');at.use_nodes=True
+00:09.156  cycles           | WARNING Driver version is too old
+REPORT {"design": "EO-01 SAR research exhibition concept", "units": "metres", "spacecraft_envelope_m": [13.64, 5.022, 5.355], "bus_structure_m": [3.0, 2.0, 2.2], "solar_frame_span_m": 12.0, "tip_sensor_span_m": 12.5, "sar_aperture_frame_m": [9.0, 1.5], "model_objects": 1626, "evaluated_triangles": 254428, "rf_modules": 54, "pv_cells": 480, "module_names": ["Bus_Structure", "Battery_Module", "SAR_Antenna_Panel", "Support_Truss", "SAR_Payload_Module", "Antenna_Deployment_Mechanism", "Solar_Array_Left", "Solar_Array_Right", "Attitude_Control_System", "Reaction_Wheel_Module", "Thruster_Module", "Communication_Antenna"], "animation_clips": ["Orbit_360", "Exploded_Assembly"], "timeline": {"Orbit_360": [1, 241], "Exploded_Assembly": [301, 493], "full_exploded_frame": 397}, "earth_texture_source": "https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-topography-bathymetry/", "notes": ["Reference image proportions interpreted using the written dimensions.", "Dark RF surface follows the written brief rather than the pale reference illustration.", "Exhibition concept, not an RF validated or flight certified design.", "Earth is scaled scenery and is omitted from the GLB."]}
+00:09.531  reports          | WARNING Path 'C:\Program Files\Blender Foundation\Blender 5.2\5.2\datafiles\assets\brushes\essentials_brushes-gp_draw.blend' cannot be made relative for Material 'Dots Stroke'
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:38:20)
+00:09.531  reports          | WARNING Path 'C:\Program Files\Blender Foundation\Blender 5.2\5.2\datafiles\assets\brushes\essentials_brushes-gp_draw.blend' cannot be made relative for Material 'Material'
+00:35.828  render           | Saved: 'E:\blender建模\SAR_Satellite\renders\SAR_Preview.png'
+Info: No new files have been packed
+Info: Saved as "SAR_Satellite.blend"
+BUILD_COMPLETE
+
+Blender quit

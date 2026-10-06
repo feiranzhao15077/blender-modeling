@@ -1,0 +1,106 @@
+[
+  {
+    "file": "01_build_structure.py",
+    "bytes": 19845
+  },
+  {
+    "file": "02_build_systems.py",
+    "bytes": 12986
+  },
+  {
+    "file": "03_stage_animation.py",
+    "bytes": 7610
+  },
+  {
+    "file": "04_refine_and_save.py",
+    "bytes": 1481
+  },
+  {
+    "file": "Design_Brief.txt",
+    "bytes": 5354
+  },
+  {
+    "file": "export_web.py",
+    "bytes": 5036
+  },
+  {
+    "file": "load_qx.py",
+    "bytes": 1110
+  },
+  {
+    "file": "package_delivery.py",
+    "bytes": 2558
+  },
+  {
+    "file": "QX450_Electronics_Detail.png",
+    "bytes": 2206665
+  },
+  {
+    "file": "QX450_Exploded.png",
+    "bytes": 2017591
+  },
+  {
+    "file": "QX450_Exploded_Assembly.mp4",
+    "bytes": 532875,
+    "duration_seconds": 6.7,
+    "resolution": [
+      960,
+      720
+    ]
+  },
+  {
+    "file": "QX450_Gimbal_Detail.png",
+    "bytes": 2370325
+  },
+  {
+    "file": "QX450_Hero.png",
+    "bytes": 2134947
+  },
+  {
+    "file": "QX450_Motor_Detail.png",
+    "bytes": 2360795
+  },
+  {
+    "file": "QX450_Research_UAV.blend",
+    "bytes": 610133
+  },
+  {
+    "file": "QX450_Turntable_360.mp4",
+    "bytes": 1097495,
+    "duration_seconds": 6.0,
+    "resolution": [
+      960,
+      720
+    ]
+  },
+  {
+    "file": "QX450_Web.glb",
+    "bytes": 10336096,
+    "nodes": 38,
+    "meshes": 18,
+    "animations": 0
+  },
+  {
+    "file": "QX450_Web_Animated.glb",
+    "bytes": 10395284,
+    "nodes": 38,
+    "meshes": 18,
+    "animations": 1
+  },
+  {
+    "file": "README.md",
+    "bytes": 3235
+  },
+  {
+    "file": "rebuild_model.py",
+    "bytes": 1023
+  },
+  {
+    "file": "Reference_Blueprint.png",
+    "bytes": 2547979
+  },
+  {
+    "file": "render_presentation.py",
+    "bytes": 3619
+  }
+]

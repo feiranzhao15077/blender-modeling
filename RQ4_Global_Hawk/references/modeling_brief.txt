@@ -1,0 +1,369 @@
+Create a high-quality 3D model of the RQ-4 Global Hawk high-altitude long-endurance unmanned aerial vehicle (HALE UAV).
+
+Use the provided blueprint reference images as the main modeling reference.
+
+The model is intended for a scientific research portfolio website, representing:
+
+- UAV technology
+- radar remote sensing
+- electromagnetic sensing
+- autonomous aerial platforms
+- intelligence reconnaissance systems
+
+
+================================================
+1. Overall Design Concept
+================================================
+
+Create a realistic aerospace engineering model of the RQ-4 Global Hawk.
+
+Style:
+
+- high-altitude surveillance UAV
+- aerospace research prototype
+- realistic military aviation engineering
+- clean aerodynamic design
+
+Avoid:
+
+- fighter aircraft shape
+- excessive stealth styling
+- sci-fi drone appearance
+- toy-like proportions
+
+
+The aircraft should emphasize:
+
+- extremely long wingspan
+- slender fuselage
+- lightweight high-altitude design
+- efficient aerodynamic structure
+
+
+================================================
+2. Aircraft Main Structure
+================================================
+
+
+Create modular components:
+
+
+A. Fuselage:
+
+- long slender cylindrical fuselage
+- smooth aerodynamic nose
+- large sensor payload section
+- tapered rear fuselage
+
+Features:
+
+- composite material panels
+- access doors
+- maintenance seams
+- antenna panels
+
+
+B. Wings:
+
+The wings are the visual focus.
+
+Create:
+
+- extremely long straight wings
+- high aspect ratio wing design
+- thin aerodynamic profile
+- smooth wing root transition
+
+Wing characteristics:
+
+- narrow chord
+- lightweight composite structure
+- slightly tapered wing tips
+
+
+C. Tail System:
+
+Create:
+
+- V-tail configuration
+- two angled vertical stabilizers
+- horizontal stabilizer surfaces
+- realistic control surfaces
+
+
+================================================
+3. Sensor Payload System
+================================================
+
+Create detailed mission payloads.
+
+
+Front underside:
+
+EO/IR sensor turret:
+
+- spherical gimbal housing
+- optical windows
+- infrared sensor modules
+- camera lenses
+
+
+Bottom fuselage:
+
+SAR radar module:
+
+- rectangular radar antenna housing
+- microwave sensor payload
+- antenna cover panel
+- mounting structure
+
+
+Add:
+
+- communication antennas
+- satellite communication dome
+- data link antennas
+
+
+================================================
+4. Engine System
+================================================
+
+Create rear-mounted turbofan engine.
+
+
+Engine:
+
+- Rolls-Royce F137 style turbofan
+
+Model:
+
+- engine nacelle
+- intake opening
+- exhaust nozzle
+- mounting structure
+
+
+Add:
+
+- aerodynamic fairing
+- maintenance panels
+
+
+================================================
+5. Landing Gear
+================================================
+
+Create realistic landing gear:
+
+
+Nose gear:
+
+- single wheel
+- hydraulic strut
+- steering mechanism
+
+
+Main landing gear:
+
+- twin wheel structure
+- realistic suspension
+- doors and covers
+
+
+Include:
+
+- tires
+- brake details
+- hydraulic components
+
+
+================================================
+6. Dimensions and Proportions
+================================================
+
+
+Use realistic RQ-4 Global Hawk proportions:
+
+
+Overall length:
+
+14.5 meters
+
+
+Wingspan:
+
+39.9 meters
+
+
+Height:
+
+4.7 meters
+
+
+Wing aspect ratio:
+
+extremely high aspect ratio
+
+
+Engine:
+
+single rear-mounted turbofan
+
+
+Keep:
+
+large wingspan-to-body ratio
+
+
+================================================
+7. Material Setup
+================================================
+
+
+Main fuselage:
+
+Material:
+
+- aerospace composite
+- matte gray coating
+- low gloss surface
+
+
+Wing:
+
+Material:
+
+- carbon fiber composite
+- smooth aerodynamic coating
+
+
+Sensor dome:
+
+Material:
+
+- radar-transparent composite
+- slightly different gray tone
+
+
+Engine:
+
+Material:
+
+- titanium alloy
+- heat resistant metal
+
+
+Windows:
+
+Material:
+
+- dark optical glass
+
+
+Landing gear:
+
+Material:
+
+- aluminum alloy
+- steel components
+
+
+================================================
+8. Surface Details
+================================================
+
+
+Add realistic aircraft details:
+
+
+- panel lines
+- maintenance hatches
+- inspection covers
+- antennas
+- navigation lights
+- control surfaces
+- aerodynamic seams
+
+
+Do not over-detail.
+
+Keep realistic aerospace scale.
+
+
+================================================
+9. Blender Modeling Workflow
+================================================
+
+
+Use:
+
+- clean topology
+- hard surface modeling
+- modular components
+- realistic bevels
+
+
+Object hierarchy:
+
+
+RQ4_Global_Hawk
+
+
+├── Main_Fuselage
+
+├── Main_Wings
+
+├── V_Tail
+
+├── Engine_Module
+
+├── EO_IR_Turret
+
+├── SAR_Payload
+
+├── Communication_Antenna
+
+├── Landing_Gear
+
+└── Control_Surface
+
+
+================================================
+10. Rendering Requirements
+================================================
+
+
+Prepare for website exhibition:
+
+
+Scene:
+
+- aerospace museum style display
+- dark scientific background
+- realistic lighting
+
+
+Create:
+
+- 360 degree rotation animation
+- close-up sensor shots
+- exploded structure animation
+
+
+================================================
+11. Scientific Identity
+================================================
+
+
+The aircraft should communicate:
+
+
+- radar remote sensing
+- SAR imaging
+- electromagnetic detection
+- autonomous UAV technology
+- aerospace engineering
+
+
+Make it look like a university aerospace laboratory demonstration model.

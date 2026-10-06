@@ -1,0 +1,275 @@
+Create a high-quality 3D model of a Synthetic Aperture Radar (SAR) satellite for a scientific research portfolio website.
+
+Use the provided SAR satellite blueprint images as the primary modeling reference.
+
+The satellite should represent a realistic Earth observation radar spacecraft used for microwave remote sensing and electromagnetic sensing research.
+
+================================================
+1. Overall Design Concept
+================================================
+
+Design a professional space engineering satellite.
+
+Style:
+- real aerospace engineering prototype
+- SAR remote sensing satellite
+- scientific research equipment
+- high-end spacecraft visualization
+
+Avoid:
+- cartoon satellite
+- simple CubeSat appearance
+- unrealistic sci-fi design
+
+The final model should look suitable for a university radar laboratory exhibition.
+
+================================================
+2. Main Satellite Structure
+================================================
+
+Create modular spacecraft components:
+
+A. Satellite bus:
+- rectangular spacecraft body
+- aluminum alloy structure
+- thermal insulation panels
+- equipment boxes
+- external cables and connectors
+
+B. SAR payload module:
+- large deployable radar antenna panel
+- rectangular phased array antenna
+- lightweight support structure
+- antenna deployment mechanism
+
+C. Solar power system:
+- two deployable solar panels
+- blue photovoltaic cells
+- folding hinges
+- support brackets
+
+
+================================================
+3. SAR Radar Antenna System
+================================================
+
+The SAR antenna is the visual focus.
+
+Create:
+
+- large rectangular SAR antenna panel
+- microwave radar array surface
+- antenna frame
+- deployment boom
+- mechanical rotation joints
+
+
+Antenna characteristics:
+
+- flat rectangular geometry
+- dark gray RF absorbing surface
+- subtle panel segmentation
+- realistic aerospace manufacturing details
+
+
+Add:
+
+- bolts
+- seams
+- mounting brackets
+- cables
+
+
+================================================
+4. Satellite Dimensions
+================================================
+
+Use realistic engineering proportions:
+
+Overall deployed length:
+
+12.5 meters
+
+
+Satellite bus:
+
+3.0 m × 2.0 m × 2.2 m
+
+
+Solar panel span:
+
+12 meters
+
+
+SAR antenna:
+
+9.0 m × 1.5 m
+
+
+Satellite height:
+
+3.2 meters
+
+
+Keep proportions consistent.
+
+================================================
+5. Structural Components
+================================================
+
+Create an exploded-view friendly design:
+
+Components:
+
+Satellite_Bus
+
+SAR_Antenna_Panel
+
+Antenna_Deployment_Mechanism
+
+Solar_Array_Left
+
+Solar_Array_Right
+
+Attitude_Control_System
+
+Reaction_Wheel_Module
+
+Thruster_Module
+
+Battery_Module
+
+Communication_Antenna
+
+
+================================================
+6. Mechanical Details
+================================================
+
+Add realistic spacecraft details:
+
+- antenna hinges
+- deployment arms
+- support trusses
+- reaction control thrusters
+- star tracker
+- communication antenna
+- thermal blankets
+- maintenance panels
+
+Use aerospace hard-surface modeling.
+
+
+================================================
+7. Materials
+================================================
+
+Satellite body:
+
+Material:
+- aluminum alloy
+- metallic surface
+- gold thermal coating
+
+
+SAR antenna:
+
+Material:
+- RF absorbing composite
+- dark gray matte surface
+- low reflectivity
+
+
+Solar panels:
+
+Material:
+- blue photovoltaic cells
+- glossy semiconductor texture
+
+
+Thermal insulation:
+
+Material:
+- multilayer insulation blanket
+- silver metallic foil
+
+
+Mechanical parts:
+
+Material:
+- titanium alloy
+- dark metal
+
+
+================================================
+8. Blender Modeling Requirements
+================================================
+
+Use:
+
+- clean topology
+- modular objects
+- realistic hard-surface workflow
+- bevel edges
+- subdivision where needed
+
+
+Object hierarchy:
+
+SAR_Satellite
+
+ ├── Satellite_Bus
+
+ ├── SAR_Antenna
+
+ ├── Solar_Array
+
+ ├── Attitude_Control
+
+ ├── Propulsion_System
+
+ └── Communication_System
+
+
+================================================
+9. Rendering Requirements
+================================================
+
+Prepare for website exhibition:
+
+Scene:
+
+- deep space background
+- Earth horizon
+- cinematic lighting
+- realistic reflections
+
+
+Create:
+
+- rotating display animation
+- exploded assembly animation
+- close-up camera shots
+
+
+================================================
+10. Research Identity
+================================================
+
+The satellite should communicate:
+
+- radar physics
+- electromagnetic sensing
+- microwave remote sensing
+- artificial intelligence assisted Earth observation
+
+Make it look like a graduate research laboratory demonstration model.
+
+================================================
+
+Final priority:
+
+1. Accurate SAR antenna geometry
+2. Realistic spacecraft structure
+3. Aerospace material appearance
+4. Scientific exhibition quality

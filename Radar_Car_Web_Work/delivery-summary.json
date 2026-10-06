@@ -1,0 +1,70 @@
+{
+  "zip": "E:\\blender建模\\Radar_Car_Web_3D_Pack.zip",
+  "zip_bytes": 50644799,
+  "files": [
+    {
+      "name": "radar-car.glb",
+      "bytes": 28200872
+    },
+    {
+      "name": "radar-car-lite.glb",
+      "bytes": 3856212
+    },
+    {
+      "name": "radar-car-cover.png",
+      "bytes": 4921170
+    },
+    {
+      "name": "radar-car-detail-front.png",
+      "bytes": 8898027
+    },
+    {
+      "name": "radar-car-detail-side.png",
+      "bytes": 8833375
+    },
+    {
+      "name": "radar-car-detail-rear.png",
+      "bytes": 9002743
+    },
+    {
+      "name": "radar-car-detail-radar.png",
+      "bytes": 8883422
+    },
+    {
+      "name": "radar-car-contact-sheet.png",
+      "bytes": 1111265
+    },
+    {
+      "name": "README.md",
+      "bytes": 6051
+    }
+  ],
+  "image_alpha": {
+    "radar-car-cover.png": {
+      "min_alpha": 0,
+      "max_alpha": 255,
+      "object_bounds_px": [
+        793,
+        140,
+        3048,
+        2020
+      ]
+    },
+    "radar-car-detail-front.png": {
+      "min_alpha": 255,
+      "max_alpha": 255
+    },
+    "radar-car-detail-side.png": {
+      "min_alpha": 255,
+      "max_alpha": 255
+    },
+    "radar-car-detail-rear.png": {
+      "min_alpha": 255,
+      "max_alpha": 255
+    },
+    "radar-car-detail-radar.png": {
+      "min_alpha": 255,
+      "max_alpha": 255
+    }
+  }
+}

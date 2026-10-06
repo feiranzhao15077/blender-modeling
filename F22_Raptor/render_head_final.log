@@ -1,0 +1,31 @@
+00:01.719  blend            | Read blend: "E:\blender建模\F22_Raptor\F22_Raptor.blend"
+BlenderMCP addon registered
+F22_RENDER_GPU CUDA ['NVIDIA GeForce RTX 4050 Laptop GPU']
+00:19.656  render           | Saved: 'E:\blender建模\F22_Raptor\F22_Head_Detail.png'
+F22_RENDER_DONE F22_Head_Detail.png
+00:35.047  render           | Saved: 'E:\blender建模\F22_Raptor\F22_Hero.png'
+F22_RENDER_DONE F22_Hero.png
+00:52.484  render           | Saved: 'E:\blender建模\F22_Raptor\F22_Cockpit_Detail.png'
+F22_RENDER_DONE F22_Cockpit_Detail.png
+01:07.015  render           | Saved: 'E:\blender建模\F22_Raptor\F22_Takeoff.png'
+F22_RENDER_DONE F22_Takeoff.png
+01:22.750  render           | Saved: 'E:\blender建模\F22_Raptor\F22_Weapon_Bay_Open.png'
+F22_RENDER_DONE F22_Weapon_Bay_Open.png
+01:34.344  render           | Saved: 'E:\blender建模\F22_Raptor\F22_Head_Side.png'
+F22_RENDER_DONE F22_Head_Side.png
+01:43.656  render           | Saved: 'E:\blender建模\F22_Raptor\F22_Head_Front.png'
+F22_RENDER_DONE F22_Head_Front.png
+01:55.312  render           | Saved: 'E:\blender建模\F22_Raptor\F22_Head_Top.png'
+F22_RENDER_DONE F22_Head_Top.png
+02:06.703  render           | Saved: 'E:\blender建模\F22_Raptor\F22_Top.png'
+F22_RENDER_DONE F22_Top.png
+02:11.625  render           | Saved: 'E:\blender建模\F22_Raptor\F22_Front.png'
+F22_RENDER_DONE F22_Front.png
+02:17.406  render           | Saved: 'E:\blender建模\F22_Raptor\F22_Side.png'
+F22_RENDER_DONE F22_Side.png
+02:28.562  render           | Saved: 'E:\blender建模\F22_Raptor\F22_Bottom.png'
+F22_RENDER_DONE F22_Bottom.png
+BlenderMCP addon unregistered
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:38:20)
+
+Blender quit

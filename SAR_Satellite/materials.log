@@ -1,0 +1,12 @@
+00:01.828  blend            | Read blend: "E:\blender建模\SAR_Satellite\SAR_Satellite.blend"
+BlenderMCP addon registered
+OLD_TEXTURE RF_Composite FILE [0.125490203499794, 0.1411764770746231, 0.1568627506494522, 1.0]
+REFRESHED_TEXTURE FILE [0.05098039656877518, 0.05882353335618973, 0.06666667014360428, 1.0]
+OLD_TEXTURE Solar_Blue FILE [0.10196079313755035, 0.14901961386203766, 0.250980406999588, 1.0]
+00:12.125  render           | Saved: 'E:\blender建模\SAR_Satellite\renders\SAR_Material_Check.png'
+信息: 已另存为 "SAR_Satellite.blend"
+MATERIALS_FINALIZED
+BlenderMCP addon unregistered
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:38:20)
+
+Blender quit

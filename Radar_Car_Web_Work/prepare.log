@@ -1,0 +1,418 @@
+00:02.046  blend            | Read blend: "E:\blender建模\Radar_Car_Web_Work\Radar_Car_Web_Preparation.blend"
+BlenderMCP addon registered
+NATIVE_PREPARED {'length': 0.6000000238418579, 'width': 0.4000000059604645, 'height': 0.44999995827674866}
+18:45:12 | INFO: Data are loaded, start creating Blender stuff
+18:45:12 | INFO: Blender create Mesh node AI_Computer | 6061-T6 | bead blasted aluminum
+18:45:12 | INFO: Blender create Mesh node AI_Computer | A4 | machined stainless fasteners
+18:45:12 | INFO: Blender create Mesh node AI_Computer | Elastomer | sealed seams
+18:45:12 | INFO: Blender create Mesh node AI_Computer | FR4 | midnight green solder mask
+18:45:12 | INFO: Blender create Mesh node AI_Computer | Gold plated RF / copper contacts
+18:45:12 | INFO: Blender create Mesh node AI_Computer | Hard anodized graphite
+18:45:12 | INFO: Blender create Mesh node AI_Computer | Laser etched legends
+18:45:12 | INFO: Blender create Mesh node Antenna_System | 6061-T6 | bead blasted aluminum
+18:45:12 | INFO: Blender create Mesh node Antenna_System | A4 | machined stainless fasteners
+18:45:12 | INFO: Blender create Mesh node Antenna_System | Elastomer | sealed seams
+18:45:12 | INFO: Blender create Mesh node Antenna_System | EPDM | all terrain rubber
+18:45:12 | INFO: Blender create Mesh node Antenna_System | GNSS | ceramic white
+18:45:12 | INFO: Blender create Mesh node Antenna_System | Hard anodized graphite
+18:45:12 | INFO: Blender create Mesh node Battery_Module | A4 | machined stainless fasteners
+18:45:12 | INFO: Blender create Mesh node Battery_Module | Caution | ochre powder coat
+18:45:13 | INFO: Blender create Mesh node Battery_Module | Elastomer | sealed seams
+18:45:13 | INFO: Blender create Mesh node Battery_Module | EPDM | all terrain rubber
+18:45:13 | INFO: Blender create Mesh node Battery_Module | Gold plated RF / copper contacts
+18:45:13 | INFO: Blender create Mesh node Battery_Module | Hard anodized graphite
+18:45:13 | INFO: Blender create Mesh node Battery_Module | Laser etched legends
+18:45:13 | INFO: Blender create Mesh node Battery_Module | Matte carbon filled enclosure
+18:45:13 | INFO: Blender create Mesh node Body_Shell | 6061-T6 | bead blasted aluminum
+18:45:13 | INFO: Blender create Mesh node Body_Shell | A4 | machined stainless fasteners
+18:45:13 | INFO: Blender create Mesh node Body_Shell | Elastomer | sealed seams
+18:45:13 | INFO: Blender create Mesh node Body_Shell | Gold plated RF / copper contacts
+18:45:13 | INFO: Blender create Mesh node Body_Shell | Hard anodized graphite
+18:45:13 | INFO: Blender create Mesh node Body_Shell | Laser etched legends
+18:45:13 | INFO: Blender create Mesh node Body_Shell | Matte carbon filled enclosure
+18:45:13 | INFO: Blender create Mesh node Body_Shell | Optical glass | dark sapphire
+18:45:13 | INFO: Blender create Mesh node Body_Shell | RF absorbing radome | fine ceramic polymer
+18:45:13 | INFO: Blender create Mesh node Body_Shell | Telemetry | ice blue diode
+18:45:13 | INFO: Blender create Mesh node Communication_Board | A4 | machined stainless fasteners
+18:45:13 | INFO: Blender create Mesh node Communication_Board | FR4 | midnight green solder mask
+18:45:13 | INFO: Blender create Mesh node Communication_Board | Gold plated RF / copper contacts
+18:45:13 | INFO: Blender create Mesh node Communication_Board | Hard anodized graphite
+18:45:13 | INFO: Blender create Mesh node Electronics_Tray | 6061-T6 | bead blasted aluminum
+18:45:13 | INFO: Blender create Mesh node Electronics_Tray | A4 | machined stainless fasteners
+18:45:13 | INFO: Blender create Mesh node Electronics_Tray | Hard anodized graphite
+18:45:13 | INFO: Blender create Mesh node Main_Chassis | 6061-T6 | bead blasted aluminum
+18:45:13 | INFO: Blender create Mesh node Main_Chassis | A4 | machined stainless fasteners
+18:45:13 | INFO: Blender create Mesh node Main_Chassis | Hard anodized graphite
+18:45:13 | INFO: Blender create Mesh node Power_Data_Harness | EPDM | all terrain rubber
+18:45:13 | INFO: Blender create Mesh node Power_Data_Harness | Matte carbon filled enclosure
+18:45:13 | INFO: Blender create Mesh node Radar_Assembly | 6061-T6 | bead blasted aluminum
+18:45:13 | INFO: Blender create Mesh node Radar_Assembly | A4 | machined stainless fasteners
+18:45:13 | INFO: Blender create Mesh node Radar_Assembly | Hard anodized graphite
+18:45:14 | INFO: Blender create Mesh node Elevation_Actuator_Anchor | 6061-T6 | bead blasted aluminum
+18:45:14 | INFO: Blender create Mesh node Elevation_Actuator_Anchor | A4 | machined stainless fasteners
+18:45:14 | INFO: Blender create Mesh node Elevation_Actuator_Anchor | Hard anodized graphite
+18:45:14 | INFO: Blender create Mesh node Radar_Panel
+18:45:14 | INFO: Blender create Mesh node Radar_Panel_Frame | 6061-T6 | bead blasted aluminum
+18:45:14 | INFO: Blender create Mesh node Radar_Panel_Frame | A4 | machined stainless fasteners
+18:45:14 | INFO: Blender create Mesh node Radar_Panel_Frame | Elastomer | sealed seams
+18:45:14 | INFO: Blender create Mesh node Radar_Panel_Frame | EPDM | all terrain rubber
+18:45:14 | INFO: Blender create Mesh node Radar_Panel_Frame | Gold plated RF / copper contacts
+18:45:14 | INFO: Blender create Mesh node Radar_Panel_Frame | Hard anodized graphite
+18:45:14 | INFO: Blender create Mesh node Radar_Gimbal | 6061-T6 | bead blasted aluminum
+18:45:14 | INFO: Blender create Mesh node Radar_Gimbal | A4 | machined stainless fasteners
+18:45:14 | INFO: Blender create Mesh node Radar_Gimbal | Elastomer | sealed seams
+18:45:14 | INFO: Blender create Mesh node Radar_Gimbal | EPDM | all terrain rubber
+18:45:14 | INFO: Blender create Mesh node Radar_Gimbal | Hard anodized graphite
+18:45:14 | INFO: Blender create Mesh node Radar_Processor | A4 | machined stainless fasteners
+18:45:14 | INFO: Blender create Mesh node Radar_Processor | FR4 | midnight green solder mask
+18:45:14 | INFO: Blender create Mesh node Radar_Processor | Gold plated RF / copper contacts
+18:45:14 | INFO: Blender create Mesh node Radar_Processor | Hard anodized graphite
+18:45:14 | INFO: Blender create Mesh node Radar_Processor | Laser etched legends
+18:45:14 | INFO: Blender create Mesh node Radar_Processor | Matte carbon filled enclosure
+18:45:14 | INFO: Blender create Mesh node Suspension_FL | 6061-T6 | bead blasted aluminum
+18:45:14 | INFO: Blender create Mesh node Suspension_FL | A4 | machined stainless fasteners
+18:45:14 | INFO: Blender create Mesh node Suspension_FL | EPDM | all terrain rubber
+18:45:14 | INFO: Blender create Mesh node Suspension_FL | Hard anodized graphite
+18:45:14 | INFO: Blender create Mesh node Suspension_FR | 6061-T6 | bead blasted aluminum
+18:45:14 | INFO: Blender create Mesh node Suspension_FR | A4 | machined stainless fasteners
+18:45:14 | INFO: Blender create Mesh node Suspension_FR | EPDM | all terrain rubber
+18:45:14 | INFO: Blender create Mesh node Suspension_FR | Hard anodized graphite
+18:45:14 | INFO: Blender create Mesh node Suspension_RL | 6061-T6 | bead blasted aluminum
+18:45:14 | INFO: Blender create Mesh node Suspension_RL | A4 | machined stainless fasteners
+18:45:14 | INFO: Blender create Mesh node Suspension_RL | EPDM | all terrain rubber
+18:45:14 | INFO: Blender create Mesh node Suspension_RL | Hard anodized graphite
+18:45:14 | INFO: Blender create Mesh node Suspension_RR | 6061-T6 | bead blasted aluminum
+18:45:14 | INFO: Blender create Mesh node Suspension_RR | A4 | machined stainless fasteners
+18:45:14 | INFO: Blender create Mesh node Suspension_RR | EPDM | all terrain rubber
+18:45:15 | INFO: Blender create Mesh node Suspension_RR | Hard anodized graphite
+18:45:15 | INFO: Blender create Mesh node Wheel_FL | 6061-T6 | bead blasted aluminum
+18:45:15 | INFO: Blender create Mesh node Wheel_FL | A4 | machined stainless fasteners
+18:45:15 | INFO: Blender create Mesh node Wheel_FL | EPDM | all terrain rubber
+18:45:15 | INFO: Blender create Mesh node Wheel_FL | Hard anodized graphite
+18:45:15 | INFO: Blender create Mesh node Wheel_FL | Laser etched legends
+18:45:15 | INFO: Blender create Mesh node Wheel_FR | 6061-T6 | bead blasted aluminum
+18:45:15 | INFO: Blender create Mesh node Wheel_FR | A4 | machined stainless fasteners
+18:45:15 | INFO: Blender create Mesh node Wheel_FR | EPDM | all terrain rubber
+18:45:15 | INFO: Blender create Mesh node Wheel_FR | Hard anodized graphite
+18:45:15 | INFO: Blender create Mesh node Wheel_FR | Laser etched legends
+18:45:15 | INFO: Blender create Mesh node Wheel_RL | 6061-T6 | bead blasted aluminum
+18:45:15 | INFO: Blender create Mesh node Wheel_RL | A4 | machined stainless fasteners
+18:45:15 | INFO: Blender create Mesh node Wheel_RL | EPDM | all terrain rubber
+18:45:15 | INFO: Blender create Mesh node Wheel_RL | Hard anodized graphite
+18:45:15 | INFO: Blender create Mesh node Wheel_RL | Laser etched legends
+18:45:15 | INFO: Blender create Mesh node Wheel_RR | 6061-T6 | bead blasted aluminum
+18:45:15 | INFO: Blender create Mesh node Wheel_RR | A4 | machined stainless fasteners
+18:45:15 | INFO: Blender create Mesh node Wheel_RR | EPDM | all terrain rubber
+18:45:16 | INFO: Blender create Mesh node Wheel_RR | Hard anodized graphite
+18:45:16 | INFO: Blender create Mesh node Wheel_RR | Laser etched legends
+18:45:16 | INFO: glTF import finished in 3.58s
+NORMAL_REPAIR radar-car.glb remaining 0 [{"mesh": "Radar_Panel_Frame | Elastomer | sealed seams", "faces": 2, "area_max": 1.3952172750464342e-12}]
+INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.2\5.2\scripts\addons_core\io_scene_gltf2\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.2\5.2\scripts\addons_core\io_scene_gltf2\bf_intern_meshopt_bridge.dll
+18:45:23 | INFO: Starting glTF 2.0 export
+18:45:23 | INFO: Extracting primitive: AI_Computer | 6061-T6 | bead blasted aluminum
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: AI_Computer | A4 | machined stainless fasteners
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: AI_Computer | Elastomer | sealed seams
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: AI_Computer | FR4 | midnight green solder mask
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: AI_Computer | Gold plated RF / copper contacts
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: AI_Computer | Hard anodized graphite
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: AI_Computer | Laser etched legends
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Antenna_System | 6061-T6 | bead blasted aluminum
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Antenna_System | A4 | machined stainless fasteners
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Antenna_System | Elastomer | sealed seams
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Antenna_System | EPDM | all terrain rubber
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Antenna_System | GNSS | ceramic white
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Antenna_System | Hard anodized graphite
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Battery_Module | A4 | machined stainless fasteners
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Battery_Module | Caution | ochre powder coat
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Battery_Module | Elastomer | sealed seams
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Battery_Module | EPDM | all terrain rubber
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Battery_Module | Gold plated RF / copper contacts
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Battery_Module | Hard anodized graphite
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Battery_Module | Laser etched legends
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Battery_Module | Matte carbon filled enclosure
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Body_Shell | 6061-T6 | bead blasted aluminum
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Body_Shell | A4 | machined stainless fasteners
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Body_Shell | Elastomer | sealed seams
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Body_Shell | Gold plated RF / copper contacts
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Body_Shell | Hard anodized graphite
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Body_Shell | Laser etched legends
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Body_Shell | Matte carbon filled enclosure
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Body_Shell | Optical glass | dark sapphire
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Body_Shell | RF absorbing radome | fine ceramic polymer
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Body_Shell | Telemetry | ice blue diode
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Communication_Board | A4 | machined stainless fasteners
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Communication_Board | FR4 | midnight green solder mask
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Communication_Board | Gold plated RF / copper contacts
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Communication_Board | Hard anodized graphite
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Electronics_Tray | 6061-T6 | bead blasted aluminum
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Electronics_Tray | A4 | machined stainless fasteners
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Electronics_Tray | Hard anodized graphite
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Main_Chassis | 6061-T6 | bead blasted aluminum
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Main_Chassis | A4 | machined stainless fasteners
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Main_Chassis | Hard anodized graphite
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Power_Data_Harness | EPDM | all terrain rubber
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Power_Data_Harness | Matte carbon filled enclosure
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Radar_Assembly | 6061-T6 | bead blasted aluminum
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Radar_Assembly | A4 | machined stainless fasteners
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Radar_Assembly | Hard anodized graphite
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Elevation_Actuator_Anchor | 6061-T6 | bead blasted aluminum
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Elevation_Actuator_Anchor | A4 | machined stainless fasteners
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Elevation_Actuator_Anchor | Hard anodized graphite
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Radar_Panel
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Radar_Panel_Frame | 6061-T6 | bead blasted aluminum
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Radar_Panel_Frame | A4 | machined stainless fasteners
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Radar_Panel_Frame | Elastomer | sealed seams
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Radar_Panel_Frame | EPDM | all terrain rubber
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Radar_Panel_Frame | Gold plated RF / copper contacts
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Radar_Panel_Frame | Hard anodized graphite
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Radar_Gimbal | 6061-T6 | bead blasted aluminum
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Radar_Gimbal | A4 | machined stainless fasteners
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Radar_Gimbal | Elastomer | sealed seams
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Radar_Gimbal | EPDM | all terrain rubber
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Radar_Gimbal | Hard anodized graphite
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Radar_Processor | A4 | machined stainless fasteners
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Radar_Processor | FR4 | midnight green solder mask
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Radar_Processor | Gold plated RF / copper contacts
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Radar_Processor | Hard anodized graphite
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Radar_Processor | Laser etched legends
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Radar_Processor | Matte carbon filled enclosure
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Suspension_FL | 6061-T6 | bead blasted aluminum
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Suspension_FL | A4 | machined stainless fasteners
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Suspension_FL | EPDM | all terrain rubber
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Suspension_FL | Hard anodized graphite
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Suspension_FR | 6061-T6 | bead blasted aluminum
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Suspension_FR | A4 | machined stainless fasteners
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Suspension_FR | EPDM | all terrain rubber
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Suspension_FR | Hard anodized graphite
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Suspension_RL | 6061-T6 | bead blasted aluminum
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Suspension_RL | A4 | machined stainless fasteners
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Suspension_RL | EPDM | all terrain rubber
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Suspension_RL | Hard anodized graphite
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Suspension_RR | 6061-T6 | bead blasted aluminum
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Suspension_RR | A4 | machined stainless fasteners
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Suspension_RR | EPDM | all terrain rubber
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Suspension_RR | Hard anodized graphite
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Wheel_FL | 6061-T6 | bead blasted aluminum
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Wheel_FL | A4 | machined stainless fasteners
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Wheel_FL | EPDM | all terrain rubber
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Wheel_FL | Hard anodized graphite
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Wheel_FL | Laser etched legends
+18:45:23 | INFO: Primitives created: 1
+18:45:23 | INFO: Extracting primitive: Wheel_FR | 6061-T6 | bead blasted aluminum
+18:45:24 | INFO: Primitives created: 1
+18:45:24 | INFO: Extracting primitive: Wheel_FR | A4 | machined stainless fasteners
+18:45:24 | INFO: Primitives created: 1
+18:45:24 | INFO: Extracting primitive: Wheel_FR | EPDM | all terrain rubber
+18:45:24 | INFO: Primitives created: 1
+18:45:24 | INFO: Extracting primitive: Wheel_FR | Hard anodized graphite
+18:45:24 | INFO: Primitives created: 1
+18:45:24 | INFO: Extracting primitive: Wheel_FR | Laser etched legends
+18:45:24 | INFO: Primitives created: 1
+18:45:24 | INFO: Extracting primitive: Wheel_RL | 6061-T6 | bead blasted aluminum
+18:45:24 | INFO: Primitives created: 1
+18:45:24 | INFO: Extracting primitive: Wheel_RL | A4 | machined stainless fasteners
+18:45:24 | INFO: Primitives created: 1
+18:45:24 | INFO: Extracting primitive: Wheel_RL | EPDM | all terrain rubber
+18:45:24 | INFO: Primitives created: 1
+18:45:24 | INFO: Extracting primitive: Wheel_RL | Hard anodized graphite
+18:45:24 | INFO: Primitives created: 1
+18:45:24 | INFO: Extracting primitive: Wheel_RL | Laser etched legends
+18:45:24 | INFO: Primitives created: 1
+18:45:24 | INFO: Extracting primitive: Wheel_RR | 6061-T6 | bead blasted aluminum
+18:45:24 | INFO: Primitives created: 1
+18:45:24 | INFO: Extracting primitive: Wheel_RR | A4 | machined stainless fasteners
+18:45:24 | INFO: Primitives created: 1
+18:45:24 | INFO: Extracting primitive: Wheel_RR | EPDM | all terrain rubber
+18:45:24 | INFO: Primitives created: 1
+18:45:24 | INFO: Extracting primitive: Wheel_RR | Hard anodized graphite
+18:45:24 | INFO: Primitives created: 1
+18:45:24 | INFO: Extracting primitive: Wheel_RR | Laser etched legends
+18:45:24 | INFO: Primitives created: 1
+18:45:24 | INFO: Finished glTF 2.0 export in 1.002011775970459 s
+
+ROUNDTRIP_CHECK radar-car.glb {"bounds": {"glTF_min_m": [-0.20000006258487701, 2.9802322387695312e-08, -0.30000007152557373], "glTF_max_m": [0.20000006258487701, 0.44999998807907104, 0.30000007152557373]}, "bad_normals": 0, "forward_verified": true, "embedded_images_loaded": 1, "material_count": 14, "final_inspection_import_count": 1, "repaired_zero_normal_faces": 2, "repairs": [{"mesh": "Radar_Panel_Frame | Elastomer | sealed seams", "faces": 2, "area_max": 1.3952172750464342e-12}]}
+18:45:24 | INFO: Data are loaded, start creating Blender stuff
+18:45:24 | INFO: Blender create Mesh node Antenna_System | 6061-T6 | bead blasted aluminum.001
+18:45:24 | INFO: Blender create Mesh node Antenna_System | Elastomer | sealed seams.001
+18:45:24 | INFO: Blender create Mesh node Antenna_System | EPDM | all terrain rubber.001
+18:45:24 | INFO: Blender create Mesh node Antenna_System | GNSS | ceramic white.001
+18:45:24 | INFO: Blender create Mesh node Antenna_System | Hard anodized graphite.001
+18:45:24 | INFO: Blender create Mesh node Battery_Module | A4 | machined stainless fasteners.001
+18:45:24 | INFO: Blender create Mesh node Battery_Module | Caution | ochre powder coat.001
+18:45:24 | INFO: Blender create Mesh node Battery_Module | Hard anodized graphite.001
+18:45:24 | INFO: Blender create Mesh node Battery_Module | Matte carbon filled enclosure.001
+18:45:24 | INFO: Blender create Mesh node Body_Shell | 6061-T6 | bead blasted aluminum.001
+18:45:24 | INFO: Blender create Mesh node Body_Shell | A4 | machined stainless fasteners.001
+18:45:24 | INFO: Blender create Mesh node Body_Shell | Elastomer | sealed seams.001
+18:45:24 | INFO: Blender create Mesh node Body_Shell | Hard anodized graphite.001
+18:45:24 | INFO: Blender create Mesh node Body_Shell | Matte carbon filled enclosure.001
+18:45:24 | INFO: Blender create Mesh node Body_Shell | Optical glass | dark sapphire.001
+18:45:24 | INFO: Blender create Mesh node Body_Shell | RF absorbing radome | fine ceramic polymer.001
+18:45:24 | INFO: Blender create Mesh node Body_Shell | Telemetry | ice blue diode.001
+18:45:24 | INFO: Blender create Mesh node Main_Chassis | 6061-T6 | bead blasted aluminum.001
+18:45:24 | INFO: Blender create Mesh node Main_Chassis | A4 | machined stainless fasteners.001
+18:45:24 | INFO: Blender create Mesh node Main_Chassis | Hard anodized graphite.001
+18:45:24 | INFO: Blender create Mesh node Radar_Assembly | 6061-T6 | bead blasted aluminum.001
+18:45:24 | INFO: Blender create Mesh node Radar_Assembly | Hard anodized graphite.001
+18:45:24 | INFO: Blender create Mesh node Elevation_Actuator_Anchor | 6061-T6 | bead blasted aluminum.001
+18:45:24 | INFO: Blender create Mesh node Elevation_Actuator_Anchor | A4 | machined stainless fasteners.001
+18:45:24 | INFO: Blender create Mesh node Elevation_Actuator_Anchor | Hard anodized graphite.001
+18:45:24 | INFO: Blender create Mesh node Radar_Panel.001
+18:45:24 | INFO: Blender create Mesh node Radar_Panel_Frame | 6061-T6 | bead blasted aluminum.001
+18:45:24 | INFO: Blender create Mesh node Radar_Panel_Frame | A4 | machined stainless fasteners.001
+18:45:24 | INFO: Blender create Mesh node Radar_Panel_Frame | Elastomer | sealed seams.001
+18:45:24 | INFO: Blender create Mesh node Radar_Panel_Frame | EPDM | all terrain rubber.001
+18:45:24 | INFO: Blender create Mesh node Radar_Panel_Frame | Gold plated RF / copper contacts.001
+18:45:24 | INFO: Blender create Mesh node Radar_Panel_Frame | Hard anodized graphite.001
+18:45:24 | INFO: Blender create Mesh node Radar_Gimbal | 6061-T6 | bead blasted aluminum.001
+18:45:24 | INFO: Blender create Mesh node Radar_Gimbal | A4 | machined stainless fasteners.001
+18:45:24 | INFO: Blender create Mesh node Radar_Gimbal | Elastomer | sealed seams.001
+18:45:24 | INFO: Blender create Mesh node Radar_Gimbal | EPDM | all terrain rubber.001
+18:45:24 | INFO: Blender create Mesh node Radar_Gimbal | Hard anodized graphite.001
+18:45:24 | INFO: Blender create Mesh node Suspension_FL | 6061-T6 | bead blasted aluminum.001
+18:45:24 | INFO: Blender create Mesh node Suspension_FL | A4 | machined stainless fasteners.001
+18:45:24 | INFO: Blender create Mesh node Suspension_FL | Hard anodized graphite.001
+18:45:24 | INFO: Blender create Mesh node Suspension_FR | 6061-T6 | bead blasted aluminum.001
+18:45:24 | INFO: Blender create Mesh node Suspension_FR | A4 | machined stainless fasteners.001
+18:45:24 | INFO: Blender create Mesh node Suspension_FR | Hard anodized graphite.001
+18:45:24 | INFO: Blender create Mesh node Suspension_RL | 6061-T6 | bead blasted aluminum.001
+18:45:24 | INFO: Blender create Mesh node Suspension_RL | A4 | machined stainless fasteners.001
+18:45:24 | INFO: Blender create Mesh node Suspension_RL | Hard anodized graphite.001
+18:45:24 | INFO: Blender create Mesh node Suspension_RR | 6061-T6 | bead blasted aluminum.001
+18:45:24 | INFO: Blender create Mesh node Suspension_RR | A4 | machined stainless fasteners.001
+18:45:24 | INFO: Blender create Mesh node Suspension_RR | Hard anodized graphite.001
+18:45:24 | INFO: Blender create Mesh node Wheel_FL | 6061-T6 | bead blasted aluminum.001
+18:45:24 | INFO: Blender create Mesh node Wheel_FL | A4 | machined stainless fasteners.001
+18:45:24 | INFO: Blender create Mesh node Wheel_FL | EPDM | all terrain rubber.001
+18:45:24 | INFO: Blender create Mesh node Wheel_FL | Hard anodized graphite.001
+18:45:24 | INFO: Blender create Mesh node Wheel_FR | 6061-T6 | bead blasted aluminum.001
+18:45:24 | INFO: Blender create Mesh node Wheel_FR | A4 | machined stainless fasteners.001
+18:45:24 | INFO: Blender create Mesh node Wheel_FR | EPDM | all terrain rubber.001
+18:45:24 | INFO: Blender create Mesh node Wheel_FR | Hard anodized graphite.001
+18:45:24 | INFO: Blender create Mesh node Wheel_RL | 6061-T6 | bead blasted aluminum.001
+18:45:24 | INFO: Blender create Mesh node Wheel_RL | A4 | machined stainless fasteners.001
+18:45:24 | INFO: Blender create Mesh node Wheel_RL | EPDM | all terrain rubber.001
+18:45:24 | INFO: Blender create Mesh node Wheel_RL | Hard anodized graphite.001
+18:45:24 | INFO: Blender create Mesh node Wheel_RR | 6061-T6 | bead blasted aluminum.001
+18:45:24 | INFO: Blender create Mesh node Wheel_RR | A4 | machined stainless fasteners.001
+18:45:24 | INFO: Blender create Mesh node Wheel_RR | EPDM | all terrain rubber.001
+18:45:24 | INFO: Blender create Mesh node Wheel_RR | Hard anodized graphite.001
+18:45:24 | INFO: glTF import finished in 0.47s
+NORMAL_REPAIR radar-car-lite.glb remaining 0 []
+ROUNDTRIP_CHECK radar-car-lite.glb {"bounds": {"glTF_min_m": [-0.20000022649765015, -4.845857620239258e-05, -0.30000030994415283], "glTF_max_m": [0.20000022649765015, 0.4499046206474304, 0.30000030994415283]}, "bad_normals": 0, "forward_verified": true, "embedded_images_loaded": 1, "material_count": 18, "final_inspection_import_count": 1, "repaired_zero_normal_faces": 0, "repairs": []}
+00:17.453  cycles           | WARNING Driver version is too old
+E:\blender建模\Radar_Car_Web_Work\prepare_pack.py:244: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  scene.world=bpy.data.worlds.new('Web | neutral studio ambient'); scene.world.use_nodes=True
+E:\blender建模\Radar_Car_Web_Work\prepare_pack.py:251: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat=bpy.data.materials.new('Web | light neutral backdrop'); mat.use_nodes=True
+00:36.359  render           | Saved: 'E:\blender建模\Radar_Car_Web_Work\roundtrip-full-left-lite-right.png'
+RENDER_START radar-car-cover.png
+01:47.656  render           | Saved: 'E:\blender建模\Radar_Car_Web_3D_Pack\radar-car-cover.png'
+RENDER_DONE radar-car-cover.png
+RENDER_START radar-car-detail-front.png
+04:12.937  render           | Saved: 'E:\blender建模\Radar_Car_Web_3D_Pack\radar-car-detail-front.png'
+RENDER_DONE radar-car-detail-front.png
+RENDER_START radar-car-detail-side.png
+05:22.390  render           | Saved: 'E:\blender建模\Radar_Car_Web_3D_Pack\radar-car-detail-side.png'
+RENDER_DONE radar-car-detail-side.png
+RENDER_START radar-car-detail-rear.png
+08:00.781  render           | Saved: 'E:\blender建模\Radar_Car_Web_3D_Pack\radar-car-detail-rear.png'
+RENDER_DONE radar-car-detail-rear.png
+RENDER_START radar-car-detail-radar.png
+11:47.062  render           | Saved: 'E:\blender建模\Radar_Car_Web_3D_Pack\radar-car-detail-radar.png'
+RENDER_DONE radar-car-detail-radar.png
+信息: 没有新的文件被打包
+信息: 已另存为 "Radar_Car_Web_Preparation.blend"
+PACK_RENDER_COMPLETE
+BlenderMCP addon unregistered
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:38:20)
+
+Blender quit

@@ -1,0 +1,20 @@
+[
+  {
+    "file": "F22_Raptor.glb",
+    "bytes": 6676852,
+    "nodes": 65,
+    "meshes": 32,
+    "triangles": 251460,
+    "animations": []
+  },
+  {
+    "file": "F22_Raptor_Animated.glb",
+    "bytes": 6817696,
+    "nodes": 65,
+    "meshes": 32,
+    "triangles": 251460,
+    "animations": [
+      "F22_Exhibition"
+    ]
+  }
+]

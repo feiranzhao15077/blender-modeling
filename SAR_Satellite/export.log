@@ -1,0 +1,38 @@
+00:01.781  blend            | Read blend: "E:\blender建模\SAR_Satellite\SAR_Satellite.blend"
+BlenderMCP addon registered
+INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.2\5.2\scripts\addons_core\io_scene_gltf2\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.2\5.2\scripts\addons_core\io_scene_gltf2\bf_intern_meshopt_bridge.dll
+19:24:07 | INFO: Starting glTF 2.0 export
+19:24:07 | INFO: Extracting primitive: Attitude deck harness | route
+19:24:07 | INFO: Primitives created: 5
+19:24:07 | INFO: Extracting primitive: Reaction wheel isolator tray | mesh.001
+19:24:07 | INFO: Primitives created: 3
+19:24:07 | INFO: Extracting primitive: Low gain antenna base | mesh.001
+19:24:07 | INFO: Primitives created: 3
+19:24:07 | INFO: Extracting primitive: Communication feed horn | mesh.001
+19:24:07 | INFO: Primitives created: 4
+19:24:07 | INFO: Extracting primitive: Nadir reaction control thruster | mesh.004
+19:24:07 | INFO: Primitives created: 4
+19:24:07 | INFO: Extracting primitive: Actuator piston | mesh.002
+19:24:07 | INFO: Primitives created: 4
+19:24:07 | INFO: Extracting primitive: Antenna end cap | mesh.002
+19:24:07 | INFO: Primitives created: 8
+19:24:07 | INFO: Extracting primitive: Coaxial payload feed | mesh.003
+19:24:07 | INFO: Primitives created: 5
+19:24:07 | INFO: Extracting primitive: Diagonal lattice strut | mesh.024
+19:24:07 | INFO: Primitives created: 3
+19:24:07 | INFO: Extracting primitive: Battery bus bar | mesh.006
+19:24:07 | INFO: Primitives created: 3
+19:24:07 | INFO: Extracting primitive: Aluminum honeycomb core | mesh.001
+19:24:07 | INFO: Primitives created: 11
+19:24:07 | INFO: Extracting primitive: Left solar leaf 1 backing | mesh.001
+19:24:07 | INFO: Primitives created: 9
+19:24:07 | INFO: Extracting primitive: Outboard fine sun sensor | mesh.003
+19:24:07 | INFO: Primitives created: 9
+19:24:08 | INFO: Finished glTF 2.0 export in 0.59759521484375 s
+
+WEB_EXPORT_COMPLETE {"web_mesh_objects": 13, "web_triangles": 254428, "web_glb_bytes": 12104392}
+BlenderMCP addon unregistered
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:38:20)
+
+Blender quit

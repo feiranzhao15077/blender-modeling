@@ -1,0 +1,377 @@
+00:01.796  blend            | Read blend: "E:\blender建模\Radar_Rover\R04_Radar_Rover.blend"
+E:\blender建模\Radar_Rover\inspect_model.py:8: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  for m in bpy.data.materials if m.use_nodes and any(n.type=='BSDF_PRINCIPLED' for n in m.node_tree.nodes)},indent=1))
+BlenderMCP addon registered
+MATERIALS {
+ "6061-T6 | bead blasted aluminum": {
+  "base": [
+   0.36000001430511475,
+   0.4099999964237213,
+   0.44999998807907104,
+   1.0
+  ],
+  "metal": 0.8399999737739563,
+  "rough": 0.3199999928474426,
+  "outputs": [
+   [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL",
+    "Surface"
+   ],
+   [
+    "TEX_NOISE",
+    "BUMP",
+    "Height"
+   ],
+   [
+    "TEX_IMAGE",
+    "NORMAL_MAP",
+    "Color"
+   ],
+   [
+    "NORMAL_MAP",
+    "BSDF_PRINCIPLED",
+    "Normal"
+   ]
+  ]
+ },
+ "A4 | machined stainless fasteners": {
+  "base": [
+   0.47999998927116394,
+   0.5299999713897705,
+   0.5799999833106995,
+   1.0
+  ],
+  "metal": 0.9399999976158142,
+  "rough": 0.23999999463558197,
+  "outputs": [
+   [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL",
+    "Surface"
+   ]
+  ]
+ },
+ "Backdrop | midnight": {
+  "base": [
+   0.008999999612569809,
+   0.014000000432133675,
+   0.01899999938905239,
+   1.0
+  ],
+  "metal": 0.11999999731779099,
+  "rough": 0.5,
+  "outputs": [
+   [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL",
+    "Surface"
+   ]
+  ]
+ },
+ "Caution | ochre powder coat": {
+  "base": [
+   0.6399999856948853,
+   0.3400000035762787,
+   0.04500000178813934,
+   1.0
+  ],
+  "metal": 0.18000000715255737,
+  "rough": 0.5299999713897705,
+  "outputs": [
+   [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL",
+    "Surface"
+   ]
+  ]
+ },
+ "Elastomer | sealed seams": {
+  "base": [
+   0.007000000216066837,
+   0.010999999940395355,
+   0.014000000432133675,
+   1.0
+  ],
+  "metal": 0.0,
+  "rough": 0.9200000166893005,
+  "outputs": [
+   [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL",
+    "Surface"
+   ]
+  ]
+ },
+ "EPDM | all terrain rubber": {
+  "base": [
+   0.017999999225139618,
+   0.020999999716877937,
+   0.024000000208616257,
+   1.0
+  ],
+  "metal": 0.0,
+  "rough": 0.8600000143051147,
+  "outputs": [
+   [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL",
+    "Surface"
+   ],
+   [
+    "TEX_NOISE",
+    "BUMP",
+    "Height"
+   ],
+   [
+    "TEX_IMAGE",
+    "NORMAL_MAP",
+    "Color"
+   ],
+   [
+    "NORMAL_MAP",
+    "BSDF_PRINCIPLED",
+    "Normal"
+   ]
+  ]
+ },
+ "FR4 | midnight green solder mask": {
+  "base": [
+   0.02500000037252903,
+   0.125,
+   0.08500000089406967,
+   1.0
+  ],
+  "metal": 0.2199999988079071,
+  "rough": 0.4300000071525574,
+  "outputs": [
+   [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL",
+    "Surface"
+   ]
+  ]
+ },
+ "GNSS | ceramic white": {
+  "base": [
+   0.5600000023841858,
+   0.6100000143051147,
+   0.6299999952316284,
+   1.0
+  ],
+  "metal": 0.07999999821186066,
+  "rough": 0.47999998927116394,
+  "outputs": [
+   [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL",
+    "Surface"
+   ]
+  ]
+ },
+ "Gold plated RF / copper contacts": {
+  "base": [
+   0.47999998927116394,
+   0.28999999165534973,
+   0.08699999749660492,
+   1.0
+  ],
+  "metal": 0.8199999928474426,
+  "rough": 0.27000001072883606,
+  "outputs": [
+   [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL",
+    "Surface"
+   ]
+  ]
+ },
+ "Hard anodized graphite": {
+  "base": [
+   0.027000000700354576,
+   0.03700000047683716,
+   0.04399999976158142,
+   1.0
+  ],
+  "metal": 0.75,
+  "rough": 0.3400000035762787,
+  "outputs": [
+   [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL",
+    "Surface"
+   ],
+   [
+    "TEX_NOISE",
+    "BUMP",
+    "Height"
+   ],
+   [
+    "TEX_IMAGE",
+    "NORMAL_MAP",
+    "Color"
+   ],
+   [
+    "NORMAL_MAP",
+    "BSDF_PRINCIPLED",
+    "Normal"
+   ]
+  ]
+ },
+ "Laser etched legends": {
+  "base": [
+   0.5699999928474426,
+   0.6399999856948853,
+   0.6800000071525574,
+   1.0
+  ],
+  "metal": 0.30000001192092896,
+  "rough": 0.5199999809265137,
+  "outputs": [
+   [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL",
+    "Surface"
+   ]
+  ]
+ },
+ "Material": {
+  "base": [
+   0.800000011920929,
+   0.800000011920929,
+   0.800000011920929,
+   1.0
+  ],
+  "metal": 0.0,
+  "rough": 0.5,
+  "outputs": [
+   [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL",
+    "Surface"
+   ]
+  ]
+ },
+ "Matte carbon filled enclosure": {
+  "base": [
+   0.06400000303983688,
+   0.07800000160932541,
+   0.08699999749660492,
+   1.0
+  ],
+  "metal": 0.15000000596046448,
+  "rough": 0.5199999809265137,
+  "outputs": [
+   [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL",
+    "Surface"
+   ],
+   [
+    "TEX_NOISE",
+    "BUMP",
+    "Height"
+   ],
+   [
+    "TEX_IMAGE",
+    "NORMAL_MAP",
+    "Color"
+   ],
+   [
+    "NORMAL_MAP",
+    "BSDF_PRINCIPLED",
+    "Normal"
+   ]
+  ]
+ },
+ "Optical glass | dark sapphire": {
+  "base": [
+   0.009999999776482582,
+   0.03999999910593033,
+   0.07999999821186066,
+   1.0
+  ],
+  "metal": 0.3499999940395355,
+  "rough": 0.11999999731779099,
+  "outputs": [
+   [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL",
+    "Surface"
+   ]
+  ]
+ },
+ "RF absorbing radome | fine ceramic polymer": {
+  "base": [
+   0.03999999910593033,
+   0.04600000008940697,
+   0.04899999871850014,
+   1.0
+  ],
+  "metal": 0.029999999329447746,
+  "rough": 0.8799999952316284,
+  "outputs": [
+   [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL",
+    "Surface"
+   ],
+   [
+    "TEX_NOISE",
+    "BUMP",
+    "Height"
+   ],
+   [
+    "TEX_IMAGE",
+    "NORMAL_MAP",
+    "Color"
+   ],
+   [
+    "NORMAL_MAP",
+    "BSDF_PRINCIPLED",
+    "Normal"
+   ]
+  ]
+ },
+ "Studio | charcoal ceramic": {
+  "base": [
+   0.01600000075995922,
+   0.02500000037252903,
+   0.032999999821186066,
+   1.0
+  ],
+  "metal": 0.44999998807907104,
+  "rough": 0.3199999928474426,
+  "outputs": [
+   [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL",
+    "Surface"
+   ]
+  ]
+ },
+ "Telemetry | ice blue diode": {
+  "base": [
+   0.008999999612569809,
+   0.2800000011920929,
+   0.9200000166893005,
+   1.0
+  ],
+  "metal": 0.07999999821186066,
+  "rough": 0.2199999988079071,
+  "outputs": [
+   [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL",
+    "Surface"
+   ]
+  ]
+ }
+}
+WIDEST [('FR | raised rim bead.001', 0.20055000483989716, 0.11720000207424164), ('RR | raised rim bead.001', 0.20055000483989716, 0.11720000207424164), ('FR | sidewall molded rib.001', 0.20000000298023224, 0.13270001113414764), ('RR | sidewall molded rib.001', 0.20000000298023224, 0.13270001113414764), ('FR | tire sidewall', 0.19966500997543335, 0.129357248544693), ('FR | tire pressure', 0.19966500997543335, 0.018041402101516724), ('RR | tire sidewall', 0.19966500997543335, 0.129357248544693), ('RR | tire pressure', 0.19966500997543335, 0.018041402101516724)]
+HIGHEST [('Radar | sealed alloy back housing', 0.1469999998807907, 0.4490138292312622), ('Radome | perimeter retention | washer.001', -0.138032004237175, 0.4429173767566681), ('Radome | perimeter retention | washer.003', 0.1419679969549179, 0.4429173767566681), ('Radome | perimeter retention | socket head.001', -0.13843132555484772, 0.4426972568035126), ('Radome | perimeter retention | socket head.003', 0.14156867563724518, 0.4426972568035126)]
+LIGHTS [('Key | large neutral softbox', 115.0), ('Fill | warm neutral card', 60.0), ('Rim | overhead strip', 140.0), ('Port | mechanical edge', 55.0), ('Top | controlled reflection', 75.0)]
+BlenderMCP addon unregistered
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:38:20)
+
+Blender quit

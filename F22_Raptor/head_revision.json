@@ -1,0 +1,21 @@
+{
+  "revision": 2,
+  "nose_tip": [
+    0,
+    -9.45,
+    1.906
+  ],
+  "radome_join_y": -6.9,
+  "canopy_length": 3.08,
+  "canopy_max_width": 1.032,
+  "canopy_max_height": 3.1329242496901593,
+  "forebody_mesh_vertices": 15559,
+  "canopy_vertices": 5929,
+  "cameras": [
+    "Head_Detail",
+    "Head_Side",
+    "Head_Front",
+    "Head_Top"
+  ],
+  "backup": "revisions/F22_Raptor_before_head_v2.blend"
+}

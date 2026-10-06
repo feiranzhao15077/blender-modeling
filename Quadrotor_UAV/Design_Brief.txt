@@ -1,0 +1,323 @@
+Create a high-quality 3D model of a professional quadrotor UAV for a scientific research portfolio website.
+
+Use the provided blueprint reference images as the main modeling guide.
+
+The UAV represents a research platform for:
+- autonomous flight control
+- radar sensing
+- AI perception
+- wireless communication experiments
+
+The final model should look like a real engineering prototype, not a toy drone.
+
+================================================
+1. Overall Design
+================================================
+
+Design a modern industrial quadrotor UAV.
+
+Style:
+- aerospace engineering
+- research laboratory prototype
+- autonomous aerial vehicle
+- military-industrial design language
+
+Avoid:
+- toy appearance
+- consumer drone style
+- unrealistic sci-fi shapes
+
+Use realistic engineering proportions.
+
+================================================
+2. Main Structure
+================================================
+
+Create the following modular components:
+
+A. Central fuselage:
+
+- compact rectangular aerodynamic body
+- carbon fiber composite shell
+- internal electronics housing
+- smooth hard-surface edges
+- maintenance panels
+
+
+B. Four-arm frame:
+
+- X-shaped quadrotor configuration
+- carbon fiber arms
+- lightweight structural design
+- motor mounting plates
+
+
+C. Landing system:
+
+- four independent landing legs
+- carbon fiber tubes
+- shock absorbing structure
+- realistic joints
+
+
+================================================
+3. Propulsion System
+================================================
+
+Create four complete motor units:
+
+Each motor includes:
+
+- brushless motor
+- motor housing
+- propeller shaft
+- mounting screws
+- cooling structure
+
+
+Propellers:
+
+- four carbon fiber propellers
+- realistic blade curvature
+- two clockwise rotation blades
+- two counter-clockwise rotation blades
+
+
+Motor naming:
+
+Motor_FL
+Motor_FR
+Motor_RL
+Motor_RR
+
+
+================================================
+4. Flight Control System
+================================================
+
+Add visible internal modules:
+
+- flight controller (FC)
+- electronic speed controllers (ESC)
+- power distribution board
+- wiring harness
+- communication module
+
+
+Create an exploded-view structure.
+
+================================================
+5. Sensor System
+================================================
+
+The UAV should support scientific sensing payloads.
+
+Add:
+
+Front sensor module:
+
+- RGB camera
+- depth sensor
+- radar mounting interface
+
+
+Top:
+
+- GNSS antenna
+- communication antenna
+
+
+Bottom:
+
+- stabilized gimbal mount
+- sensor payload connector
+
+
+================================================
+6. Dimensions
+================================================
+
+Use realistic medium UAV proportions:
+
+Overall size:
+
+Motor-to-motor diagonal:
+
+450 mm
+
+
+Body length:
+
+320 mm
+
+
+Body width:
+
+320 mm
+
+
+Height:
+
+250 mm
+
+
+Propeller size:
+
+10 inch
+
+
+Motor diameter:
+
+28 mm
+
+
+Battery:
+
+155 × 48 × 40 mm
+
+
+Maximum takeoff weight:
+
+1.2 - 1.8 kg
+
+
+Keep all proportions consistent.
+
+================================================
+7. Material Setup
+================================================
+
+Carbon fiber frame:
+
+Material:
+- carbon fiber composite
+- dark matte surface
+- subtle fiber texture
+
+
+Body shell:
+
+Material:
+- aluminum alloy
+- matte engineering plastic
+
+
+Motor:
+
+Material:
+- anodized aluminum
+- metallic surface
+
+
+Propeller:
+
+Material:
+- carbon fiber
+- semi-gloss
+
+
+Camera:
+
+Material:
+- glass lens
+- dark optical coating
+
+
+Battery:
+
+Material:
+- aluminum enclosure
+- polymer connectors
+
+
+================================================
+8. Mechanical Details
+================================================
+
+Add realistic engineering details:
+
+- screws
+- bolts
+- cable connectors
+- cooling vents
+- antenna mounts
+- battery lock mechanism
+- motor wires
+
+Use hard-surface modeling techniques.
+
+
+================================================
+9. Blender Workflow
+================================================
+
+Requirements:
+
+- clean topology
+- modular objects
+- realistic bevels
+- subdivision where necessary
+- editable components
+
+
+Object hierarchy:
+
+Quadrotor_UAV
+
+├── Main_Body
+
+├── Carbon_Frame
+
+├── Motor_FL
+
+├── Motor_FR
+
+├── Motor_RL
+
+├── Motor_RR
+
+├── Propeller_System
+
+├── Flight_Controller
+
+├── Battery_Module
+
+├── Camera_Gimbal
+
+├── Communication_Module
+
+
+================================================
+10. Rendering
+================================================
+
+Prepare for personal website exhibition.
+
+Scene:
+
+- dark scientific showroom
+- studio lighting
+- realistic reflections
+- high-quality materials
+
+
+Create:
+
+- 360 degree rotation animation
+- exploded assembly animation
+- close-up shots of components
+
+
+================================================
+11. Research Identity
+================================================
+
+The UAV should visually communicate:
+
+- autonomous robotics
+- radar sensing
+- electromagnetic detection
+- AI perception
+- flight control research
+
+Make it look like a university laboratory UAV prototype.

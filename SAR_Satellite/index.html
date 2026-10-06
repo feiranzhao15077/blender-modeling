@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>EO-01 | SAR 卫星科研展示</title>
+  <link rel="stylesheet" href="exhibition.css">
+  <link rel="preload" href="renders/SAR_Hero.png" as="image">
+  <script type="module" src="vendor/model-viewer.min.js"></script>
+  <script type="module" src="exhibition.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <a class="wordmark" href="./" aria-label="EO-01 卫星展示首页">EO-01 <span>/ SAR</span></a>
+    <div class="masthead-actions"><span class="collection-label">Space systems · Research collection</span><button id="theme" aria-label="切换明暗主题">明暗</button></div>
+  </header>
+  <main>
+    <div class="intro">
+      <div><h1>合成孔径雷达卫星</h1><p>面向微波遥感与电磁感知研究的模块化航天器展示模型。</p></div>
+      <a class="download" href="SAR_Satellite_Web.glb" download>下载 3D 模型</a>
+    </div>
+    <section class="exhibit" aria-label="可交互的 SAR 卫星三维模型">
+      <model-viewer id="satellite" src="SAR_Satellite_Web.glb"
+        poster="renders/SAR_Hero.png" alt="金色卫星主体、两侧蓝色太阳翼和大型深灰色矩形雷达天线"
+        camera-controls camera-orbit="23deg 66deg 22m" camera-target="0m 1.3m 1m"
+        field-of-view="35deg" min-camera-orbit="auto auto 2.5m" max-camera-orbit="auto auto 36m"
+        environment-image="neutral" exposure="1.05" shadow-intensity="0"
+        animation-name="Orbit_360" animation-crossfade-duration="0" interaction-prompt="none">
+        <div slot="progress-bar" class="load-progress" aria-hidden="true"><div id="load-line"></div></div>
+      </model-viewer>
+      <div id="status" class="status" role="status">正在载入三维模型…</div>
+      <div class="viewer-note">拖动旋转 · 滚轮缩放</div>
+    </section>
+    <div class="controls">
+      <div class="view-options" role="group" aria-label="选择展示视角">
+        <button data-view="overview" aria-pressed="true">整体</button>
+        <button data-view="radar" aria-pressed="false">雷达阵面</button>
+        <button data-view="bus" aria-pressed="false">卫星平台</button>
+      </div>
+      <div class="motion-options" role="group" aria-label="动画控制">
+        <button id="rotate" aria-pressed="false" disabled>旋转展示</button>
+        <button id="explode" aria-pressed="false" disabled>分解装配</button>
+        <div class="explode-scrub"><label for="explosion">分解程度</label><input id="explosion" type="range" min="0" max="100" value="0" step="1" disabled><output id="explode-value" for="explosion">0%</output></div>
+      </div>
+    </div>
+    <div class="specifications" aria-label="模型主要尺寸">
+      <div><span>整体展开跨度</span><strong>12.5 <small>m</small></strong></div>
+      <div><span>SAR 天线框</span><strong>9.0 × 1.5 <small>m</small></strong></div>
+      <div><span>卫星主体</span><strong>3.0 × 2.0 × 2.2 <small>m</small></strong></div>
+      <div><span>太阳翼跨度</span><strong>12.0 <small>m</small></strong></div>
+    </div>
+    <details class="notes"><summary>模型与展示说明</summary><p>依据所提供参考图和尺寸制作的科研展示概念模型。阵面包含 6 段天线叶片、54 个模块；两侧太阳翼共 480 个电池片。可分离的部件包括天线支撑、展开机构、反作用轮、电池和推进模块。</p><p>模型采用米制尺寸，GLB 内含 Orbit_360 和 Exploded_Assembly 两段动画。地球为渲染场景素材。结构与阵面图案用于可视化展示，未进行射频性能或航天工程验证。</p></details>
+  </main>
+  <footer><span>MICROWAVE REMOTE SENSING / ELECTROMAGNETIC SENSING</span><a href="README.md">使用说明</a></footer>
+</body>
+</html>

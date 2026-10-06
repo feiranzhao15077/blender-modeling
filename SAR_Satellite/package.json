@@ -1,0 +1,15 @@
+{
+  "name": "sar-satellite-exhibition",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local interactive preview for the EO-01 SAR satellite asset",
+  "scripts": {
+    "preview": "python preview_server.py"
+  },
+  "dependencies": {
+    "@google/model-viewer": "^4.3.1"
+  },
+  "devDependencies": {
+    "gltf-validator": "^2.0.0-dev.3.10"
+  }
+}

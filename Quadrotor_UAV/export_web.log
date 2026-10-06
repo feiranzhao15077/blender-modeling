@@ -1,0 +1,89 @@
+00:02.062  blend            | Read blend: "E:\blender建模\Quadrotor_UAV\QX450_Research_UAV.blend"
+BlenderMCP addon registered
+INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.2\5.2\scripts\addons_core\io_scene_gltf2\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.2\5.2\scripts\addons_core\io_scene_gltf2\bf_intern_meshopt_bridge.dll
+20:08:38 | INFO: Starting glTF 2.0 export
+20:08:38 | INFO: Extracting primitive: Battery_Module | web surfaces
+20:08:38 | INFO: Primitives created: 9
+20:08:38 | INFO: Extracting primitive: Camera_Gimbal | web surfaces
+20:08:38 | INFO: Primitives created: 10
+20:08:38 | INFO: Extracting primitive: Carbon_Frame | web surfaces
+20:08:38 | INFO: Primitives created: 6
+20:08:38 | INFO: Extracting primitive: Communication_Module | web surfaces
+20:08:39 | INFO: Primitives created: 7
+20:08:39 | INFO: Extracting primitive: ESC_System | web surfaces
+20:08:39 | INFO: Primitives created: 7
+20:08:39 | INFO: Extracting primitive: Flight_Controller | web surfaces
+20:08:39 | INFO: Primitives created: 9
+20:08:39 | INFO: Extracting primitive: Front_Sensor_Module | web surfaces
+20:08:39 | INFO: Primitives created: 9
+20:08:39 | INFO: Extracting primitive: Landing_Gear | web surfaces
+20:08:39 | INFO: Primitives created: 7
+20:08:39 | INFO: Extracting primitive: Main_Body | web surfaces
+20:08:39 | INFO: Primitives created: 9
+20:08:39 | INFO: Extracting primitive: Motor_FL | web surfaces
+20:08:39 | INFO: Primitives created: 5
+20:08:39 | INFO: Extracting primitive: Motor_FR | web surfaces
+20:08:39 | INFO: Primitives created: 5
+20:08:39 | INFO: Extracting primitive: Motor_RL | web surfaces
+20:08:39 | INFO: Primitives created: 5
+20:08:39 | INFO: Extracting primitive: Motor_RR | web surfaces
+20:08:39 | INFO: Primitives created: 5
+20:08:39 | INFO: Extracting primitive: Power_Distribution | web surfaces
+20:08:39 | INFO: Primitives created: 8
+20:08:39 | INFO: Extracting primitive: Propeller_FL_CW | web surfaces
+20:08:39 | INFO: Primitives created: 6
+20:08:39 | INFO: Extracting primitive: Propeller_FR_CCW | web surfaces
+20:08:39 | INFO: Primitives created: 6
+20:08:39 | INFO: Extracting primitive: Propeller_RL_CCW | web surfaces
+20:08:39 | INFO: Primitives created: 6
+20:08:39 | INFO: Extracting primitive: Propeller_RR_CW | web surfaces
+20:08:39 | INFO: Primitives created: 6
+20:08:39 | INFO: Finished glTF 2.0 export in 0.6171689033508301 s
+
+QX_WEB_DONE QX450_Web.glb
+20:08:39 | INFO: Starting glTF 2.0 export
+20:08:39 | INFO: Extracting primitive: Battery_Module | web surfaces
+20:08:39 | INFO: Primitives created: 9
+20:08:39 | INFO: Extracting primitive: Camera_Gimbal | web surfaces
+20:08:39 | INFO: Primitives created: 10
+20:08:39 | INFO: Extracting primitive: Carbon_Frame | web surfaces
+20:08:39 | INFO: Primitives created: 6
+20:08:39 | INFO: Extracting primitive: Communication_Module | web surfaces
+20:08:39 | INFO: Primitives created: 7
+20:08:39 | INFO: Extracting primitive: ESC_System | web surfaces
+20:08:39 | INFO: Primitives created: 7
+20:08:39 | INFO: Extracting primitive: Flight_Controller | web surfaces
+20:08:39 | INFO: Primitives created: 9
+20:08:39 | INFO: Extracting primitive: Front_Sensor_Module | web surfaces
+20:08:39 | INFO: Primitives created: 9
+20:08:39 | INFO: Extracting primitive: Landing_Gear | web surfaces
+20:08:39 | INFO: Primitives created: 7
+20:08:39 | INFO: Extracting primitive: Main_Body | web surfaces
+20:08:39 | INFO: Primitives created: 9
+20:08:39 | INFO: Extracting primitive: Motor_FL | web surfaces
+20:08:39 | INFO: Primitives created: 5
+20:08:39 | INFO: Extracting primitive: Motor_FR | web surfaces
+20:08:39 | INFO: Primitives created: 5
+20:08:39 | INFO: Extracting primitive: Motor_RL | web surfaces
+20:08:39 | INFO: Primitives created: 5
+20:08:39 | INFO: Extracting primitive: Motor_RR | web surfaces
+20:08:39 | INFO: Primitives created: 5
+20:08:39 | INFO: Extracting primitive: Power_Distribution | web surfaces
+20:08:39 | INFO: Primitives created: 8
+20:08:39 | INFO: Extracting primitive: Propeller_FL_CW | web surfaces
+20:08:39 | INFO: Primitives created: 6
+20:08:39 | INFO: Extracting primitive: Propeller_FR_CCW | web surfaces
+20:08:39 | INFO: Primitives created: 6
+20:08:39 | INFO: Extracting primitive: Propeller_RL_CCW | web surfaces
+20:08:39 | INFO: Primitives created: 6
+20:08:39 | INFO: Extracting primitive: Propeller_RR_CW | web surfaces
+20:08:39 | INFO: Primitives created: 6
+20:08:40 | INFO: Finished glTF 2.0 export in 0.932410478591919 s
+
+QX_WEB_DONE QX450_Web_Animated.glb
+[{"file": "QX450_Web.glb", "bytes": 10336096, "nodes": 38, "meshes": 18, "animations": 0}, {"file": "QX450_Web_Animated.glb", "bytes": 10395284, "nodes": 38, "meshes": 18, "animations": 1}]
+BlenderMCP addon unregistered
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:38:20)
+
+Blender quit

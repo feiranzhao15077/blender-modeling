@@ -1,0 +1,756 @@
+E:\blender建模\Radar_Rover\build_rover.py:157: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes=True
+STAGE chassis complete
+STAGE suspension complete
+STAGE wheels complete
+STAGE electronic trays complete
+STAGE enclosure complete
+STAGE phased array and gimbal complete
+STAGE antennas complete
+STAGE packed web compatible microfinish complete
+E:\blender建模\Radar_Rover\build_rover.py:858: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  SC.world.use_nodes=True
+00:03.547  cycles           | WARNING Driver version is too old
+STAGE studio and turntable ready
+ENVELOPE {"min_m": [-0.30000001192092896, -0.20000000298023224, 2.9802322387695312e-08], "max_m": [0.30000001192092896, 0.20000000298023224, 0.44999998807907104], "dimensions_mm": [600.0000238418579, 400.0000059604645, 449.99995827674866]}
+00:05.063  reports          | WARNING Path 'C:\Program Files\Blender Foundation\Blender 5.2\5.2\datafiles\assets\brushes\essentials_brushes-gp_draw.blend' cannot be made relative for Material 'Dots Stroke'
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:38:20)
+00:05.063  reports          | WARNING Path 'C:\Program Files\Blender Foundation\Blender 5.2\5.2\datafiles\assets\brushes\essentials_brushes-gp_draw.blend' cannot be made relative for Material 'Material'
+00:05.063  reports          | WARNING Path 'C:\Users\15077\AppData\Local\Temp\codex-clipboard-142cb945-8950-4ed1-9f55-1a260b595ca9.png' cannot be made relative for Image 'codex-clipboard-142cb945-8950-4ed1-9f55-1a260b595ca9.png'
+00:05.063  reports          | WARNING Path 'C:\Windows\Fonts\bahnschrift.ttf' cannot be made relative for Font 'Bahnschrift Regular'
+00:05.063  reports          | WARNING Path 'C:\Windows\Fonts\DejaVuSansMono.ttf' cannot be made relative for Font 'DejaVu Sans Mono Book'
+Info: Saved as "R04_Radar_Rover.blend"
+INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.2\5.2\scripts\addons_core\io_scene_gltf2\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.2\5.2\scripts\addons_core\io_scene_gltf2\bf_intern_meshopt_bridge.dll
+09:30:14 | INFO: Starting glTF 2.0 export
+09:30:14 | INFO: Extracting primitive: AI_Computer | 6061-T6 | bead blasted aluminum
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: AI_Computer | A4 | machined stainless fasteners
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: AI_Computer | Elastomer | sealed seams
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: AI_Computer | FR4 | midnight green solder mask
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: AI_Computer | Gold plated RF / copper contacts
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: AI_Computer | Hard anodized graphite
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: AI_Computer | Laser etched legends
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Antenna_System | 6061-T6 | bead blasted aluminum
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Antenna_System | A4 | machined stainless fasteners
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Antenna_System | Elastomer | sealed seams
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Antenna_System | EPDM | all terrain rubber
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Antenna_System | GNSS | ceramic white
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Antenna_System | Hard anodized graphite
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Battery_Module | A4 | machined stainless fasteners
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Battery_Module | Caution | ochre powder coat
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Battery_Module | Elastomer | sealed seams
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Battery_Module | EPDM | all terrain rubber
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Battery_Module | Gold plated RF / copper contacts
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Battery_Module | Hard anodized graphite
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Battery_Module | Laser etched legends
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Battery_Module | Matte carbon filled enclosure
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Body_Shell | 6061-T6 | bead blasted aluminum
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Body_Shell | A4 | machined stainless fasteners
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Body_Shell | Elastomer | sealed seams
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Body_Shell | Gold plated RF / copper contacts
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Body_Shell | Hard anodized graphite
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Body_Shell | Laser etched legends
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Body_Shell | Matte carbon filled enclosure
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Body_Shell | Optical glass | dark sapphire
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Body_Shell | RF absorbing radome | fine ceramic polymer
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Body_Shell | Telemetry | ice blue diode
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Communication_Board | A4 | machined stainless fasteners
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Communication_Board | FR4 | midnight green solder mask
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Communication_Board | Gold plated RF / copper contacts
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Communication_Board | Hard anodized graphite
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Electronics_Tray | 6061-T6 | bead blasted aluminum
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Electronics_Tray | A4 | machined stainless fasteners
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Electronics_Tray | Hard anodized graphite
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Main_Chassis | 6061-T6 | bead blasted aluminum
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Main_Chassis | A4 | machined stainless fasteners
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Main_Chassis | Hard anodized graphite
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Power_Data_Harness | EPDM | all terrain rubber
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Power_Data_Harness | Matte carbon filled enclosure
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Radar_Assembly | 6061-T6 | bead blasted aluminum
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Radar_Assembly | A4 | machined stainless fasteners
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Radar_Assembly | Hard anodized graphite
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Elevation_Actuator_Anchor | 6061-T6 | bead blasted aluminum
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Elevation_Actuator_Anchor | A4 | machined stainless fasteners
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Elevation_Actuator_Anchor | Hard anodized graphite
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Radar_Panel
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Radar_Panel_Frame | 6061-T6 | bead blasted aluminum
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Radar_Panel_Frame | A4 | machined stainless fasteners
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Radar_Panel_Frame | Elastomer | sealed seams
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Radar_Panel_Frame | EPDM | all terrain rubber
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Radar_Panel_Frame | Gold plated RF / copper contacts
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Radar_Panel_Frame | Hard anodized graphite
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Radar_Gimbal | 6061-T6 | bead blasted aluminum
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Radar_Gimbal | A4 | machined stainless fasteners
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Radar_Gimbal | Elastomer | sealed seams
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Radar_Gimbal | EPDM | all terrain rubber
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Radar_Gimbal | Hard anodized graphite
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Radar_Processor | A4 | machined stainless fasteners
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Radar_Processor | FR4 | midnight green solder mask
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Radar_Processor | Gold plated RF / copper contacts
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Radar_Processor | Hard anodized graphite
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Radar_Processor | Laser etched legends
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Radar_Processor | Matte carbon filled enclosure
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Suspension_FL | 6061-T6 | bead blasted aluminum
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Suspension_FL | A4 | machined stainless fasteners
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Suspension_FL | EPDM | all terrain rubber
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Suspension_FL | Hard anodized graphite
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Suspension_FR | 6061-T6 | bead blasted aluminum
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Suspension_FR | A4 | machined stainless fasteners
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Suspension_FR | EPDM | all terrain rubber
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Suspension_FR | Hard anodized graphite
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Suspension_RL | 6061-T6 | bead blasted aluminum
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Suspension_RL | A4 | machined stainless fasteners
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Suspension_RL | EPDM | all terrain rubber
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Suspension_RL | Hard anodized graphite
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Suspension_RR | 6061-T6 | bead blasted aluminum
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Suspension_RR | A4 | machined stainless fasteners
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Suspension_RR | EPDM | all terrain rubber
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Suspension_RR | Hard anodized graphite
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Wheel_FL | 6061-T6 | bead blasted aluminum
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Wheel_FL | A4 | machined stainless fasteners
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Wheel_FL | EPDM | all terrain rubber
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Wheel_FL | Hard anodized graphite
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Wheel_FL | Laser etched legends
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Wheel_FR | 6061-T6 | bead blasted aluminum
+09:30:14 | INFO: Primitives created: 1
+09:30:14 | INFO: Extracting primitive: Wheel_FR | A4 | machined stainless fasteners
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Wheel_FR | EPDM | all terrain rubber
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Wheel_FR | Hard anodized graphite
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Wheel_FR | Laser etched legends
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Wheel_RL | 6061-T6 | bead blasted aluminum
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Wheel_RL | A4 | machined stainless fasteners
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Wheel_RL | EPDM | all terrain rubber
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Wheel_RL | Hard anodized graphite
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Wheel_RL | Laser etched legends
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Wheel_RR | 6061-T6 | bead blasted aluminum
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Wheel_RR | A4 | machined stainless fasteners
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Wheel_RR | EPDM | all terrain rubber
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Wheel_RR | Hard anodized graphite
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Wheel_RR | Laser etched legends
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Finished glTF 2.0 export in 1.1324849128723145 s
+
+09:30:15 | INFO: Starting glTF 2.0 export
+09:30:15 | INFO: Extracting primitive: AI_Computer | 6061-T6 | bead blasted aluminum
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: AI_Computer | A4 | machined stainless fasteners
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: AI_Computer | Elastomer | sealed seams
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: AI_Computer | FR4 | midnight green solder mask
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: AI_Computer | Gold plated RF / copper contacts
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: AI_Computer | Hard anodized graphite
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: AI_Computer | Laser etched legends
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Antenna_System | 6061-T6 | bead blasted aluminum
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Antenna_System | A4 | machined stainless fasteners
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Antenna_System | Elastomer | sealed seams
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Antenna_System | EPDM | all terrain rubber
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Antenna_System | GNSS | ceramic white
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Antenna_System | Hard anodized graphite
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Battery_Module | A4 | machined stainless fasteners
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Battery_Module | Caution | ochre powder coat
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Battery_Module | Elastomer | sealed seams
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Battery_Module | EPDM | all terrain rubber
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Battery_Module | Gold plated RF / copper contacts
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Battery_Module | Hard anodized graphite
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Battery_Module | Laser etched legends
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Battery_Module | Matte carbon filled enclosure
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Body_Shell | 6061-T6 | bead blasted aluminum
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Body_Shell | A4 | machined stainless fasteners
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Body_Shell | Elastomer | sealed seams
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Body_Shell | Gold plated RF / copper contacts
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Body_Shell | Hard anodized graphite
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Body_Shell | Laser etched legends
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Body_Shell | Matte carbon filled enclosure
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Body_Shell | Optical glass | dark sapphire
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Body_Shell | RF absorbing radome | fine ceramic polymer
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Body_Shell | Telemetry | ice blue diode
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Communication_Board | A4 | machined stainless fasteners
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Communication_Board | FR4 | midnight green solder mask
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Communication_Board | Gold plated RF / copper contacts
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Communication_Board | Hard anodized graphite
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Electronics_Tray | 6061-T6 | bead blasted aluminum
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Electronics_Tray | A4 | machined stainless fasteners
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Electronics_Tray | Hard anodized graphite
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Main_Chassis | 6061-T6 | bead blasted aluminum
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Main_Chassis | A4 | machined stainless fasteners
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Main_Chassis | Hard anodized graphite
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Power_Data_Harness | EPDM | all terrain rubber
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Power_Data_Harness | Matte carbon filled enclosure
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Radar_Assembly | 6061-T6 | bead blasted aluminum
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Radar_Assembly | A4 | machined stainless fasteners
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Radar_Assembly | Hard anodized graphite
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Elevation_Actuator_Anchor | 6061-T6 | bead blasted aluminum
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Elevation_Actuator_Anchor | A4 | machined stainless fasteners
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Elevation_Actuator_Anchor | Hard anodized graphite
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Radar_Panel
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Radar_Panel_Frame | 6061-T6 | bead blasted aluminum
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Radar_Panel_Frame | A4 | machined stainless fasteners
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Radar_Panel_Frame | Elastomer | sealed seams
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Radar_Panel_Frame | EPDM | all terrain rubber
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Radar_Panel_Frame | Gold plated RF / copper contacts
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Radar_Panel_Frame | Hard anodized graphite
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Radar_Gimbal | 6061-T6 | bead blasted aluminum
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Radar_Gimbal | A4 | machined stainless fasteners
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Radar_Gimbal | Elastomer | sealed seams
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Radar_Gimbal | EPDM | all terrain rubber
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Radar_Gimbal | Hard anodized graphite
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Radar_Processor | A4 | machined stainless fasteners
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Radar_Processor | FR4 | midnight green solder mask
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Radar_Processor | Gold plated RF / copper contacts
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Radar_Processor | Hard anodized graphite
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Radar_Processor | Laser etched legends
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Radar_Processor | Matte carbon filled enclosure
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Suspension_FL | 6061-T6 | bead blasted aluminum
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Suspension_FL | A4 | machined stainless fasteners
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Suspension_FL | EPDM | all terrain rubber
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Suspension_FL | Hard anodized graphite
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Suspension_FR | 6061-T6 | bead blasted aluminum
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Suspension_FR | A4 | machined stainless fasteners
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Suspension_FR | EPDM | all terrain rubber
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Suspension_FR | Hard anodized graphite
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Suspension_RL | 6061-T6 | bead blasted aluminum
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Suspension_RL | A4 | machined stainless fasteners
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Suspension_RL | EPDM | all terrain rubber
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Suspension_RL | Hard anodized graphite
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Suspension_RR | 6061-T6 | bead blasted aluminum
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Suspension_RR | A4 | machined stainless fasteners
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Suspension_RR | EPDM | all terrain rubber
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Suspension_RR | Hard anodized graphite
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Wheel_FL | 6061-T6 | bead blasted aluminum
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Wheel_FL | A4 | machined stainless fasteners
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Wheel_FL | EPDM | all terrain rubber
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Wheel_FL | Hard anodized graphite
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Wheel_FL | Laser etched legends
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Wheel_FR | 6061-T6 | bead blasted aluminum
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Wheel_FR | A4 | machined stainless fasteners
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Wheel_FR | EPDM | all terrain rubber
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Wheel_FR | Hard anodized graphite
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Wheel_FR | Laser etched legends
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Wheel_RL | 6061-T6 | bead blasted aluminum
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Wheel_RL | A4 | machined stainless fasteners
+09:30:15 | INFO: Primitives created: 1
+09:30:15 | INFO: Extracting primitive: Wheel_RL | EPDM | all terrain rubber
+09:30:16 | INFO: Primitives created: 1
+09:30:16 | INFO: Extracting primitive: Wheel_RL | Hard anodized graphite
+09:30:16 | INFO: Primitives created: 1
+09:30:16 | INFO: Extracting primitive: Wheel_RL | Laser etched legends
+09:30:16 | INFO: Primitives created: 1
+09:30:16 | INFO: Extracting primitive: Wheel_RR | 6061-T6 | bead blasted aluminum
+09:30:16 | INFO: Primitives created: 1
+09:30:16 | INFO: Extracting primitive: Wheel_RR | A4 | machined stainless fasteners
+09:30:16 | INFO: Primitives created: 1
+09:30:16 | INFO: Extracting primitive: Wheel_RR | EPDM | all terrain rubber
+09:30:16 | INFO: Primitives created: 1
+09:30:16 | INFO: Extracting primitive: Wheel_RR | Hard anodized graphite
+09:30:16 | INFO: Primitives created: 1
+09:30:16 | INFO: Extracting primitive: Wheel_RR | Laser etched legends
+09:30:16 | INFO: Primitives created: 1
+09:30:16 | INFO: Draco encoder: Encoding mesh AI_Computer | 6061-T6 | bead blasted aluminum.
+09:30:16 | INFO: Draco encoder: Encoding mesh AI_Computer | A4 | machined stainless fasteners.
+09:30:16 | INFO: Draco encoder: Encoding mesh AI_Computer | Elastomer | sealed seams.
+09:30:16 | INFO: Draco encoder: Encoding mesh AI_Computer | FR4 | midnight green solder mask.
+09:30:16 | INFO: Draco encoder: Encoding mesh AI_Computer | Gold plated RF / copper contacts.
+09:30:16 | INFO: Draco encoder: Encoding mesh AI_Computer | Hard anodized graphite.
+09:30:16 | INFO: Draco encoder: Encoding mesh AI_Computer | Laser etched legends.
+09:30:16 | INFO: Draco encoder: Encoding mesh Antenna_System | 6061-T6 | bead blasted aluminum.
+09:30:16 | INFO: Draco encoder: Encoding mesh Antenna_System | A4 | machined stainless fasteners.
+09:30:16 | INFO: Draco encoder: Encoding mesh Antenna_System | Elastomer | sealed seams.
+09:30:16 | INFO: Draco encoder: Encoding mesh Antenna_System | EPDM | all terrain rubber.
+09:30:16 | INFO: Draco encoder: Encoding mesh Antenna_System | GNSS | ceramic white.
+09:30:16 | INFO: Draco encoder: Encoding mesh Antenna_System | Hard anodized graphite.
+09:30:16 | INFO: Draco encoder: Encoding mesh Battery_Module | A4 | machined stainless fasteners.
+09:30:16 | INFO: Draco encoder: Encoding mesh Battery_Module | Caution | ochre powder coat.
+09:30:16 | INFO: Draco encoder: Encoding mesh Battery_Module | Elastomer | sealed seams.
+09:30:16 | INFO: Draco encoder: Encoding mesh Battery_Module | EPDM | all terrain rubber.
+09:30:16 | INFO: Draco encoder: Encoding mesh Battery_Module | Gold plated RF / copper contacts.
+09:30:16 | INFO: Draco encoder: Encoding mesh Battery_Module | Hard anodized graphite.
+09:30:16 | INFO: Draco encoder: Encoding mesh Battery_Module | Laser etched legends.
+09:30:16 | INFO: Draco encoder: Encoding mesh Battery_Module | Matte carbon filled enclosure.
+09:30:16 | INFO: Draco encoder: Encoding mesh Body_Shell | 6061-T6 | bead blasted aluminum.
+09:30:16 | INFO: Draco encoder: Encoding mesh Body_Shell | A4 | machined stainless fasteners.
+09:30:16 | INFO: Draco encoder: Encoding mesh Body_Shell | Elastomer | sealed seams.
+09:30:16 | INFO: Draco encoder: Encoding mesh Body_Shell | Gold plated RF / copper contacts.
+09:30:16 | INFO: Draco encoder: Encoding mesh Body_Shell | Hard anodized graphite.
+09:30:16 | INFO: Draco encoder: Encoding mesh Body_Shell | Laser etched legends.
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 7680 vertices, 11280 indices, raw size: 268320, encoded size: 30506, compression ratio: 8.80
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 19664 vertices, 38304 indices, raw size: 705600, encoded size: 89656, compression ratio: 7.87
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1424 vertices, 2256 indices, raw size: 50080, encoded size: 5999, compression ratio: 8.35
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 384 vertices, 564 indices, raw size: 13416, encoded size: 2065, compression ratio: 6.50
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 16432 vertices, 50016 indices, raw size: 625600, encoded size: 67387, compression ratio: 9.28
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 9216 vertices, 13536 indices, raw size: 321984, encoded size: 39672, compression ratio: 8.12
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 4714 vertices, 9624 indices, raw size: 163344, encoded size: 18071, compression ratio: 9.04
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1560 vertices, 4152 indices, raw size: 58224, encoded size: 10151, compression ratio: 5.74
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 2400 vertices, 10368 indices, raw size: 97152, encoded size: 12486, compression ratio: 7.78
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1040 vertices, 4608 indices, raw size: 42432, encoded size: 6444, compression ratio: 6.58
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 2982 vertices, 9384 indices, raw size: 114192, encoded size: 16437, compression ratio: 6.95
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 904 vertices, 2292 indices, raw size: 33512, encoded size: 6032, compression ratio: 5.56
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 8190 vertices, 17724 indices, raw size: 289336, encoded size: 34366, compression ratio: 8.42
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 768 vertices, 1128 indices, raw size: 26832, encoded size: 3632, compression ratio: 7.39
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 384 vertices, 564 indices, raw size: 13416, encoded size: 2329, compression ratio: 5.76
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 360 vertices, 564 indices, raw size: 12648, encoded size: 2024, compression ratio: 6.25
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 363 vertices, 1920 indices, raw size: 15456, encoded size: 2352, compression ratio: 6.57
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 592 vertices, 1416 indices, raw size: 21776, encoded size: 3894, compression ratio: 5.59
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 384 vertices, 564 indices, raw size: 13416, encoded size: 2203, compression ratio: 6.09
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 12536 vertices, 25308 indices, raw size: 432824, encoded size: 43333, compression ratio: 9.99
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 768 vertices, 1128 indices, raw size: 26832, encoded size: 3672, compression ratio: 7.31
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 7792 vertices, 18852 indices, raw size: 286856, encoded size: 42970, compression ratio: 6.68
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 42531 vertices, 120816 indices, raw size: 1601152, encoded size: 211361, compression ratio: 7.58
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 5013 vertices, 14508 indices, raw size: 189432, encoded size: 26504, compression ratio: 7.15
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 840 vertices, 1980 indices, raw size: 30840, encoded size: 3466, compression ratio: 8.90
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 17192 vertices, 25992 indices, raw size: 602128, encoded size: 79031, compression ratio: 7.62
+DracoEnco09:30:16 | INFO: Draco encoder: Encoding mesh Body_Shell | Matte carbon filled enclosure.
+09:30:16 | INFO: Draco encoder: Encoding mesh Body_Shell | Optical glass | dark sapphire.
+09:30:16 | INFO: Draco encoder: Encoding mesh Body_Shell | RF absorbing radome | fine ceramic polymer.
+09:30:16 | INFO: Draco encoder: Encoding mesh Body_Shell | Telemetry | ice blue diode.
+09:30:16 | INFO: Draco encoder: Encoding mesh Communication_Board | A4 | machined stainless fasteners.
+09:30:16 | INFO: Draco encoder: Encoding mesh Communication_Board | FR4 | midnight green solder mask.
+09:30:16 | INFO: Draco encoder: Encoding mesh Communication_Board | Gold plated RF / copper contacts.
+09:30:16 | INFO: Draco encoder: Encoding mesh Communication_Board | Hard anodized graphite.
+09:30:16 | INFO: Draco encoder: Encoding mesh Electronics_Tray | 6061-T6 | bead blasted aluminum.
+09:30:16 | INFO: Draco encoder: Encoding mesh Electronics_Tray | A4 | machined stainless fasteners.
+09:30:16 | INFO: Draco encoder: Encoding mesh Electronics_Tray | Hard anodized graphite.
+09:30:16 | INFO: Draco encoder: Encoding mesh Main_Chassis | 6061-T6 | bead blasted aluminum.
+09:30:16 | INFO: Draco encoder: Encoding mesh Main_Chassis | A4 | machined stainless fasteners.
+09:30:16 | INFO: Draco encoder: Encoding mesh Main_Chassis | Hard anodized graphite.
+09:30:16 | INFO: Draco encoder: Encoding mesh Power_Data_Harness | EPDM | all terrain rubber.
+09:30:16 | INFO: Draco encoder: Encoding mesh Power_Data_Harness | Matte carbon filled enclosure.
+09:30:16 | INFO: Draco encoder: Encoding mesh Radar_Assembly | 6061-T6 | bead blasted aluminum.
+09:30:16 | INFO: Draco encoder: Encoding mesh Radar_Assembly | A4 | machined stainless fasteners.
+09:30:16 | INFO: Draco encoder: Encoding mesh Radar_Assembly | Hard anodized graphite.
+09:30:16 | INFO: Draco encoder: Encoding mesh Elevation_Actuator_Anchor | 6061-T6 | bead blasted aluminum.
+09:30:16 | INFO: Draco encoder: Encoding mesh Elevation_Actuator_Anchor | A4 | machined stainless fasteners.
+09:30:16 | INFO: Draco encoder: Encoding mesh Elevation_Actuator_Anchor | Hard anodized graphite.
+09:30:16 | INFO: Draco encoder: Encoding mesh Radar_Panel.001.
+09:30:16 | INFO: Draco encoder: Encoding mesh Radar_Panel_Frame | 6061-T6 | bead blasted aluminum.
+09:30:16 | INFO: Draco encoder: Encoding mesh Radar_Panel_Frame | A4 | machined stainless fasteners.
+09:30:16 | INFO: Draco encoder: Encoding mesh Radar_Panel_Frame | Elastomer | sealed seams.
+der | Preserve triangle order: no
+DracoEncoder | Encoded 32448 vertices, 68064 indices, raw size: 1127136, encoded size: 89751, compression ratio: 12.56
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 5132 vertices, 7920 indices, raw size: 180064, encoded size: 31887, compression ratio: 5.65
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 680 vertices, 1716 indices, raw size: 25192, encoded size: 4909, compression ratio: 5.13
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 356 vertices, 564 indices, raw size: 12520, encoded size: 2166, compression ratio: 5.78
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 2064 vertices, 5112 indices, raw size: 76272, encoded size: 10162, compression ratio: 7.51
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 17064 vertices, 31620 indices, raw size: 609032, encoded size: 77364, compression ratio: 7.87
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 384 vertices, 564 indices, raw size: 13416, encoded size: 2162, compression ratio: 6.21
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 7904 vertices, 38184 indices, raw size: 329040, encoded size: 34844, compression ratio: 9.44
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 7828 vertices, 12312 indices, raw size: 273520, encoded size: 32534, compression ratio: 8.41
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 768 vertices, 1140 indices, raw size: 26856, encoded size: 5136, compression ratio: 5.23
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 3688 vertices, 10128 indices, raw size: 138144, encoded size: 18746, compression ratio: 7.37
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 768 vertices, 1128 indices, raw size: 26832, encoded size: 3451, compression ratio: 7.78
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 6464 vertices, 17160 indices, raw size: 240912, encoded size: 31618, compression ratio: 7.62
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 21848 vertices, 59208 indices, raw size: 816912, encoded size: 106335, compression ratio: 7.68
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 3760 vertices, 6228 indices, raw size: 132776, encoded size: 19554, compression ratio: 6.79
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 2145 vertices, 11520 indices, raw size: 91680, encoded size: 8608, compression ratio: 10.65
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1152 vertices, 1692 indices, raw size: 40248, encoded size: 5104, compression ratio: 7.89
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1128 vertices, 2868 indices, raw size: 41832, encoded size: 6786, compression ratio: 6.16
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 7376 vertices, 20256 indices, raw size: 276288, encoded size: 40758, compression ratio: 6.78
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1296 vertices, 5760 indices, raw size: 52928, encoded size: 7344, compression ratio: 7.21
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 656 vertices, 2880 indices, raw size: 26688, encoded size: 5044, compression ratio: 5.29
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 456 vertices, 1140 indices, raw size: 16872, encoded size: 3091, compression ratio: 5.46
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 568 vertices, 1428 indices, raw size: 21032, encoded size: 4019, compression ratio: 5.23
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 356 vertices, 564 indices, raw size: 12520, encoded size: 2034, compression ratio: 6.16
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 9200 vertices, 14256 indices, raw size: 322912, encoded size: 39267, compression ratio: 8.22
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 8176 vertices, 23712 indices, raw size: 308672, encoded size: 43564, compression ratio: 7.09
+DracoEncoder | Pre09:30:16 | INFO: Draco encoder: Encoding mesh Radar_Panel_Frame | EPDM | all terrain rubber.
+09:30:16 | INFO: Draco encoder: Encoding mesh Radar_Panel_Frame | Gold plated RF / copper contacts.
+09:30:16 | INFO: Draco encoder: Encoding mesh Radar_Panel_Frame | Hard anodized graphite.
+09:30:16 | INFO: Draco encoder: Encoding mesh Radar_Gimbal | 6061-T6 | bead blasted aluminum.
+09:30:16 | INFO: Draco encoder: Encoding mesh Radar_Gimbal | A4 | machined stainless fasteners.
+09:30:16 | INFO: Draco encoder: Encoding mesh Radar_Gimbal | Elastomer | sealed seams.
+09:30:16 | INFO: Draco encoder: Encoding mesh Radar_Gimbal | EPDM | all terrain rubber.
+09:30:16 | INFO: Draco encoder: Encoding mesh Radar_Gimbal | Hard anodized graphite.
+09:30:16 | INFO: Draco encoder: Encoding mesh Radar_Processor | A4 | machined stainless fasteners.
+09:30:16 | INFO: Draco encoder: Encoding mesh Radar_Processor | FR4 | midnight green solder mask.
+09:30:16 | INFO: Draco encoder: Encoding mesh Radar_Processor | Gold plated RF / copper contacts.
+09:30:16 | INFO: Draco encoder: Encoding mesh Radar_Processor | Hard anodized graphite.
+09:30:16 | INFO: Draco encoder: Encoding mesh Radar_Processor | Laser etched legends.
+09:30:16 | INFO: Draco encoder: Encoding mesh Radar_Processor | Matte carbon filled enclosure.
+09:30:16 | INFO: Draco encoder: Encoding mesh Suspension_FL | 6061-T6 | bead blasted aluminum.
+09:30:16 | INFO: Draco encoder: Encoding mesh Suspension_FL | A4 | machined stainless fasteners.
+09:30:16 | INFO: Draco encoder: Encoding mesh Suspension_FL | EPDM | all terrain rubber.
+09:30:16 | INFO: Draco encoder: Encoding mesh Suspension_FL | Hard anodized graphite.
+09:30:16 | INFO: Draco encoder: Encoding mesh Suspension_FR | 6061-T6 | bead blasted aluminum.
+09:30:16 | INFO: Draco encoder: Encoding mesh Suspension_FR | A4 | machined stainless fasteners.
+09:30:16 | INFO: Draco encoder: Encoding mesh Suspension_FR | EPDM | all terrain rubber.
+09:30:16 | INFO: Draco encoder: Encoding mesh Suspension_FR | Hard anodized graphite.
+09:30:16 | INFO: Draco encoder: Encoding mesh Suspension_RL | 6061-T6 | bead blasted aluminum.
+09:30:16 | INFO: Draco encoder: Encoding mesh Suspension_RL | A4 | machined stainless fasteners.
+09:30:16 | INFO: Draco encoder: Encoding mesh Suspension_RL | EPDM | all terrain rubber.
+serve triangle order: no
+DracoEncoder | Encoded 925 vertices, 3444 indices, raw size: 36488, encoded size: 3337, compression ratio: 10.93
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 715 vertices, 3840 indices, raw size: 30560, encoded size: 3938, compression ratio: 7.76
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 408 vertices, 996 indices, raw size: 15048, encoded size: 3216, compression ratio: 4.68
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 7866 vertices, 17640 indices, raw size: 279312, encoded size: 26410, compression ratio: 10.58
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 2916 vertices, 5520 indices, raw size: 104352, encoded size: 19290, compression ratio: 5.41
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 21852 vertices, 62616 indices, raw size: 823664, encoded size: 115204, compression ratio: 7.15
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1296 vertices, 5760 indices, raw size: 52928, encoded size: 7064, compression ratio: 7.49
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 539 vertices, 2880 indices, raw size: 23008, encoded size: 3405, compression ratio: 6.76
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 3792 vertices, 9132 indices, raw size: 139608, encoded size: 21947, compression ratio: 6.36
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 19664 vertices, 38304 indices, raw size: 705600, encoded size: 91741, compression ratio: 7.69
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 384 vertices, 564 indices, raw size: 13416, encoded size: 2269, compression ratio: 5.91
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 7216 vertices, 36480 indices, raw size: 303616, encoded size: 30251, compression ratio: 10.04
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 11904 vertices, 17484 indices, raw size: 415896, encoded size: 52032, compression ratio: 7.99
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 3882 vertices, 7968 indices, raw size: 134688, encoded size: 15316, compression ratio: 8.79
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 384 vertices, 564 indices, raw size: 13416, encoded size: 2220, compression ratio: 6.04
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 3808 vertices, 9108 indices, raw size: 140072, encoded size: 22608, compression ratio: 6.20
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 51683 vertices, 255780 indices, raw size: 2165160, encoded size: 168134, compression ratio: 12.88
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 2400 vertices, 10080 indices, raw size: 96640, encoded size: 16255, compression ratio: 5.95
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 3216 vertices, 7968 indices, raw size: 118848, encoded size: 20739, compression ratio: 5.73
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 3808 vertices, 9108 indices, raw size: 140072, encoded size: 22622, compression ratio: 6.19
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 51683 vertices, 255780 indices, raw size: 2165160, encoded size: 168291, compression ratio: 12.87
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 2400 vertices, 10080 indices, raw size: 96640, encoded size: 16260, compression ratio: 5.94
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 3216 vertices, 7968 indices, raw size: 118848, encoded size: 20738, compression ratio: 5.73
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 3808 vertices, 9108 indices, raw size: 140072, encoded size: 22607, compression ratio: 6.20
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 51339 vertices, 254928 indices, raw size: 2152448, encoded size: 165253, compression ratio: 13.03
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 2400 vertices, 10080 indices, raw size: 96640, encoded size: 16255, compression ratio: 5.9509:30:16 | INFO: Draco encoder: Encoding mesh Suspension_RL | Hard anodized graphite.
+09:30:16 | INFO: Draco encoder: Encoding mesh Suspension_RR | 6061-T6 | bead blasted aluminum.
+09:30:16 | INFO: Draco encoder: Encoding mesh Suspension_RR | A4 | machined stainless fasteners.
+09:30:16 | INFO: Draco encoder: Encoding mesh Suspension_RR | EPDM | all terrain rubber.
+09:30:16 | INFO: Draco encoder: Encoding mesh Suspension_RR | Hard anodized graphite.
+09:30:16 | INFO: Draco encoder: Encoding mesh Wheel_FL | 6061-T6 | bead blasted aluminum.
+09:30:16 | INFO: Draco encoder: Encoding mesh Wheel_FL | A4 | machined stainless fasteners.
+09:30:16 | INFO: Draco encoder: Encoding mesh Wheel_FL | EPDM | all terrain rubber.
+09:30:16 | INFO: Draco encoder: Encoding mesh Wheel_FL | Hard anodized graphite.
+09:30:16 | INFO: Draco encoder: Encoding mesh Wheel_FL | Laser etched legends.
+09:30:16 | INFO: Draco encoder: Encoding mesh Wheel_FR | 6061-T6 | bead blasted aluminum.
+09:30:16 | INFO: Draco encoder: Encoding mesh Wheel_FR | A4 | machined stainless fasteners.
+09:30:16 | INFO: Draco encoder: Encoding mesh Wheel_FR | EPDM | all terrain rubber.
+09:30:16 | INFO: Draco encoder: Encoding mesh Wheel_FR | Hard anodized graphite.
+09:30:16 | INFO: Draco encoder: Encoding mesh Wheel_FR | Laser etched legends.
+09:30:16 | INFO: Draco encoder: Encoding mesh Wheel_RL | 6061-T6 | bead blasted aluminum.
+09:30:16 | INFO: Draco encoder: Encoding mesh Wheel_RL | A4 | machined stainless fasteners.
+09:30:16 | INFO: Draco encoder: Encoding mesh Wheel_RL | EPDM | all terrain rubber.
+09:30:16 | INFO: Draco encoder: Encoding mesh Wheel_RL | Hard anodized graphite.
+09:30:16 | INFO: Draco encoder: Encoding mesh Wheel_RL | Laser etched legends.
+09:30:16 | INFO: Draco encoder: Encoding mesh Wheel_RR | 6061-T6 | bead blasted aluminum.
+09:30:16 | INFO: Draco encoder: Encoding mesh Wheel_RR | A4 | machined stainless fasteners.
+09:30:16 | INFO: Draco encoder: Encoding mesh Wheel_RR | EPDM | all terrain rubber.
+09:30:16 | INFO: Draco encoder: Encoding mesh Wheel_RR | Hard anodized graphite.
+09:30:16 | INFO: Draco encoder: Encoding mesh Wheel_RR | Laser etched legends.
+09:30:16 | INFO: Finished glTF 2.0 export in 1.370112419128418 s
+
+STAGE GLB export complete; 128 web objects
+00:28.360  render           | Saved: 'E:\blender建模\Radar_Rover\R04_Preview.png'
+BUILD_COMPLETE {"model": "R04_Radar_Rover", "blender": "5.2.1 LTS", "assembly_objects": 1244, "material_count": 16, "web_objects": 128, "bounds": {"min_m": [-0.30000001192092896, -0.20000000298023224, 2.9802322387695312e-08], "max_m": [0.30000001192092896, 0.20000000298023224, 0.44999998807907104], "dimensions_mm": [600.0000238418579, 400.0000059604645, 449.99995827674866]}, "wheel_count": 4, "wheelbase_mm": 380, "animation": {"start": 1, "end": 240, "fps": 24, "loop_seconds": 10}, "glb_bytes": 33964208, "web_glb_bytes": 4509460}
+
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 3216 vertices, 7968 indices, raw size: 118848, encoded size: 20741, compression ratio: 5.73
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 3808 vertices, 9108 indices, raw size: 140072, encoded size: 22625, compression ratio: 6.19
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 51339 vertices, 254928 indices, raw size: 2152448, encoded size: 165414, compression ratio: 13.01
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 2400 vertices, 10080 indices, raw size: 96640, encoded size: 16260, compression ratio: 5.94
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 3216 vertices, 7968 indices, raw size: 118848, encoded size: 20738, compression ratio: 5.73
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 4768 vertices, 12000 indices, raw size: 176448, encoded size: 25747, compression ratio: 6.85
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 21324 vertices, 60312 indices, raw size: 802224, encoded size: 120267, compression ratio: 6.67
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 36744 vertices, 77076 indices, raw size: 1318984, encoded size: 217097, compression ratio: 6.08
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 2400 vertices, 8040 indices, raw size: 92816, encoded size: 14963, compression ratio: 6.20
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 3204 vertices, 7620 indices, raw size: 114056, encoded size: 11618, compression ratio: 9.82
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 4768 vertices, 12000 indices, raw size: 176448, encoded size: 25772, compression ratio: 6.85
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 21324 vertices, 60312 indices, raw size: 802224, encoded size: 120317, compression ratio: 6.67
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 36798 vertices, 77076 indices, raw size: 1320232, encoded size: 217204, compression ratio: 6.08
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 2400 vertices, 8040 indices, raw size: 92816, encoded size: 14962, compression ratio: 6.20
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 3140 vertices, 7620 indices, raw size: 112648, encoded size: 11217, compression ratio: 10.04
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 4768 vertices, 12000 indices, raw size: 176448, encoded size: 25747, compression ratio: 6.85
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 21324 vertices, 60312 indices, raw size: 802224, encoded size: 120267, compression ratio: 6.67
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 36744 vertices, 77076 indices, raw size: 1318984, encoded size: 217097, compression ratio: 6.08
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 2400 vertices, 8040 indices, raw size: 92816, encoded size: 14963, compression ratio: 6.20
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 3204 vertices, 7620 indices, raw size: 114056, encoded size: 11618, compression ratio: 9.82
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 4768 vertices, 12000 indices, raw size: 176448, encoded size: 25772, compression ratio: 6.85
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 21324 vertices, 60312 indices, raw size: 802224, encoded size: 120317, compression ratio: 6.67
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 36798 vertices, 77076 indices, raw size: 1320232, encoded size: 217204, compression ratio: 6.08
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 2400 vertices, 8040 indices, raw size: 92816, encoded size: 14962, compression ratio: 6.20
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 3140 vertices, 7620 indices, raw size: 112648, encoded size: 11217, compression ratio: 10.04
+
+Blender quit

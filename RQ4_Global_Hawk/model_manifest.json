@@ -1,0 +1,15 @@
+{
+  "scene": "RQ-4 | Global Hawk Research Display",
+  "objects": 635,
+  "aircraft_objects": 608,
+  "length_m": 14.5,
+  "wingspan_m": 39.9,
+  "height_m": 4.7,
+  "animation_frames": [
+    1,
+    480
+  ],
+  "fps": 30,
+  "source": "user supplied reference",
+  "internal_equipment": "illustrative"
+}

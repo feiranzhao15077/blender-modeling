@@ -1,0 +1,47 @@
+{
+  "units": "m",
+  "length": 18.9,
+  "wingspan": 13.6,
+  "height": 5.1,
+  "sceneObjects": 1021,
+  "animation": {
+    "fps": 30,
+    "start": 1,
+    "end": 660,
+    "turntable": [
+      1,
+      241
+    ],
+    "weaponBay": [
+      271,
+      391
+    ],
+    "takeoff": [
+      421,
+      660
+    ]
+  },
+  "components": [
+    "Nose_Radome",
+    "Cockpit_Canopy",
+    "Main_Fuselage",
+    "Left_Wing",
+    "Right_Wing",
+    "Vertical_Tails",
+    "Horizontal_Stabilators",
+    "Engine_Left",
+    "Engine_Right",
+    "Exhaust_Nozzles",
+    "Weapon_Bays",
+    "Landing_Gear",
+    "Sensors_and_Markings"
+  ],
+  "internalSystems": "Illustrative exterior-reference-based visualization",
+  "dimensionsSource": "https://www.jble.af.mil/About-Us/Fact-Sheets/show/Article/104506/f-22-raptor/",
+  "materials": 30,
+  "cameraCount": 19,
+  "headRevision": 2,
+  "headRevisionFile": "head_revision.json",
+  "aftRevision": 4,
+  "aftRevisionFile": "aft_revision.json"
+}

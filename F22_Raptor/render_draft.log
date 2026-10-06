@@ -1,0 +1,12 @@
+00:01.859  blend            | Read blend: "E:\blender建模\F22_Raptor\F22_Raptor.blend"
+00:01.875  reports          | WARNING 库文件, 加载空场景
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:38:20)
+BlenderMCP addon registered
+F22_RENDER_GPU CUDA ['NVIDIA GeForce RTX 4050 Laptop GPU']
+00:05.453  render           | Saved: 'E:\blender建模\F22_Raptor\F22_Draft.png'
+F22_RENDER_DONE F22_Draft.png
+00:08.406  render           | Saved: 'E:\blender建模\F22_Raptor\F22_Top_Draft.png'
+F22_RENDER_DONE F22_Top_Draft.png
+BlenderMCP addon unregistered
+
+Blender quit

@@ -1,0 +1,10 @@
+00:01.719  blend            | Read blend: "E:\blender建模\SAR_Satellite\SAR_Satellite.blend"
+BlenderMCP addon registered
+ASSEMBLED_BOUNDS_METRES [12.5, 4.402606964111328, 3.200000047683716]
+00:21.031  render           | Saved: 'E:\blender建模\SAR_Satellite\renders\SAR_Preview_Final.png'
+信息: 已另存为 "SAR_Satellite.blend"
+ASSEMBLY_FINALIZED
+BlenderMCP addon unregistered
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:38:20)
+
+Blender quit
