@@ -1,0 +1,269 @@
+{
+  "units": "mm",
+  "assembled_dimensions_mm": [
+    149.91,
+    126.773,
+    68.998
+  ],
+  "physical_model_pieces": 10,
+  "nominal_pin_mm": 3.0,
+  "nominal_socket_mm": 3.6,
+  "minimum_propeller_thickness_mm": 1.8,
+  "landing_side_wall_mm": 3.2,
+  "printer_target": "MakerBot Replicator Z18, stock 0.4 mm nozzle, PLA",
+  "mesh_validation": "Each of the 9 individual STL designs: one connected positive-volume manifold solid, zero degenerate faces",
+  "parts": [
+    {
+      "manifold": true,
+      "nonmanifold_edges": 0,
+      "connected_solids": 1,
+      "degenerate_faces": 0,
+      "volume_mm3": 15456.298,
+      "part": "01",
+      "file": "01_Airframe_1x.stl",
+      "quantity": 1,
+      "dimensions_mm": [
+        98.785,
+        98.785,
+        16.8
+      ],
+      "triangles": 64866
+    },
+    {
+      "manifold": true,
+      "nonmanifold_edges": 0,
+      "connected_solids": 1,
+      "degenerate_faces": 0,
+      "volume_mm3": 10247.668,
+      "part": "02",
+      "file": "02_Upper_Body_1x.stl",
+      "quantity": 1,
+      "dimensions_mm": [
+        28.159,
+        49.417,
+        17.998
+      ],
+      "triangles": 40460
+    },
+    {
+      "manifold": true,
+      "nonmanifold_edges": 0,
+      "connected_solids": 1,
+      "degenerate_faces": 0,
+      "volume_mm3": 3418.652,
+      "part": "03",
+      "file": "03_Landing_Side_2x.stl",
+      "quantity": 2,
+      "dimensions_mm": [
+        84.576,
+        52.6,
+        8.5
+      ],
+      "triangles": 36492
+    },
+    {
+      "manifold": true,
+      "nonmanifold_edges": 0,
+      "connected_solids": 1,
+      "degenerate_faces": 0,
+      "volume_mm3": 6845.426,
+      "part": "04",
+      "file": "04_Battery_1x.stl",
+      "quantity": 1,
+      "dimensions_mm": [
+        15.846,
+        40.8,
+        14.4
+      ],
+      "triangles": 24062
+    },
+    {
+      "manifold": true,
+      "nonmanifold_edges": 0,
+      "connected_solids": 1,
+      "degenerate_faces": 0,
+      "volume_mm3": 3561.377,
+      "part": "05",
+      "file": "05_Camera_Gimbal_1x.stl",
+      "quantity": 1,
+      "dimensions_mm": [
+        20.4,
+        27.4,
+        14.8
+      ],
+      "triangles": 20284
+    },
+    {
+      "manifold": true,
+      "nonmanifold_edges": 0,
+      "connected_solids": 1,
+      "degenerate_faces": 0,
+      "volume_mm3": 872.985,
+      "part": "06",
+      "file": "06_Propeller_CW_2x.stl",
+      "quantity": 2,
+      "dimensions_mm": [
+        71.173,
+        13.94,
+        3.4
+      ],
+      "triangles": 17408
+    },
+    {
+      "manifold": true,
+      "nonmanifold_edges": 0,
+      "connected_solids": 1,
+      "degenerate_faces": 0,
+      "volume_mm3": 872.982,
+      "part": "07",
+      "file": "07_Propeller_CCW_2x.stl",
+      "quantity": 2,
+      "dimensions_mm": [
+        71.173,
+        13.94,
+        3.4
+      ],
+      "triangles": 17282
+    },
+    {
+      "manifold": true,
+      "nonmanifold_edges": 0,
+      "connected_solids": 1,
+      "degenerate_faces": 0,
+      "volume_mm3": 238.438,
+      "part": "08",
+      "file": "08_Test_Pin_1x.stl",
+      "quantity": 1,
+      "dimensions_mm": [
+        10.0,
+        10.0,
+        7.5
+      ],
+      "triangles": 4640
+    },
+    {
+      "manifold": true,
+      "nonmanifold_edges": 0,
+      "connected_solids": 1,
+      "degenerate_faces": 0,
+      "volume_mm3": 979.8,
+      "part": "09",
+      "file": "09_Test_Sockets_1x.stl",
+      "quantity": 1,
+      "dimensions_mm": [
+        28.0,
+        10.0,
+        4.0
+      ],
+      "triangles": 808
+    }
+  ],
+  "layout": [
+    {
+      "part": "01",
+      "copy": 1,
+      "bbox_xy_mm": [
+        10.0,
+        10.0,
+        108.78,
+        108.78
+      ]
+    },
+    {
+      "part": "03",
+      "copy": 1,
+      "bbox_xy_mm": [
+        116.78,
+        10.0,
+        201.36,
+        62.6
+      ]
+    },
+    {
+      "part": "03",
+      "copy": 2,
+      "bbox_xy_mm": [
+        10.0,
+        116.78,
+        94.58,
+        169.38
+      ]
+    },
+    {
+      "part": "02",
+      "copy": 1,
+      "bbox_xy_mm": [
+        102.58,
+        116.78,
+        130.73,
+        166.2
+      ]
+    },
+    {
+      "part": "04",
+      "copy": 1,
+      "bbox_xy_mm": [
+        138.73,
+        116.78,
+        154.58,
+        157.58
+      ]
+    },
+    {
+      "part": "05",
+      "copy": 1,
+      "bbox_xy_mm": [
+        162.58,
+        116.78,
+        182.98,
+        144.19
+      ]
+    },
+    {
+      "part": "06",
+      "copy": 1,
+      "bbox_xy_mm": [
+        190.98,
+        116.78,
+        262.15,
+        130.72
+      ]
+    },
+    {
+      "part": "06",
+      "copy": 2,
+      "bbox_xy_mm": [
+        10.0,
+        177.38,
+        81.17,
+        191.32
+      ]
+    },
+    {
+      "part": "07",
+      "copy": 1,
+      "bbox_xy_mm": [
+        89.17,
+        177.38,
+        160.35,
+        191.32
+      ]
+    },
+    {
+      "part": "07",
+      "copy": 2,
+      "bbox_xy_mm": [
+        168.35,
+        177.38,
+        239.52,
+        191.32
+      ]
+    }
+  ],
+  "layout_xy_mm": [
+    262.15,
+    191.32
+  ],
+  "physical_print_test": "Not performed; fit coupons supplied",
+  "slicing": "STL preparation complete; slice with the actual Z18 extruder/material profile to obtain .makerbot"
+}
